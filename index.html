@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PANOPTES · Global Intelligence</title>
+<meta name="description" content="PANOPTES — Global Intelligence, Research & Strategic Analysis System。數據來自 PANOPTES Core 自動發布的真實快照；研究紀錄，不構成投資或政策建議。">
+<style>
+:root{--bg:#f6f1e4;--panel:#fffdf6;--panel2:#f0e9d8;--border:#d8cfb8;--text:#23272e;
+--muted:#7a7667;--navy:#16233a;--gold:#a9802f;--green:#4a6b3f;--red:#9c3a2e}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font:15px/1.75 Georgia,'Palatino Linotype','Noto Serif TC',serif;min-height:100vh}
+a{color:var(--navy);text-decoration:none;border-bottom:1px dotted var(--gold)}a:hover{color:var(--gold)}
+header{background:var(--navy);color:var(--bg);padding:34px 24px 26px}
+header .wrap{max-width:1180px;margin:0 auto}
+h1{font-size:30px;letter-spacing:.08em;color:#fff;font-weight:600}
+h1 .mark{color:var(--gold)}
+.sub{color:#c9c2ae;font-size:13px;margin-top:6px;letter-spacing:.03em}
+.toolbar{display:flex;justify-content:flex-end;gap:10px;padding:10px 24px;max-width:1180px;margin:0 auto}
+.toolbar button{background:none;border:1px solid var(--border);color:var(--muted);padding:3px 12px;border-radius:6px;cursor:pointer;font:inherit;font-size:12px}
+.toolbar button.on{color:var(--gold);border-color:var(--gold)}
+nav.sections{display:flex;flex-wrap:wrap;gap:5px;padding:12px 24px;max-width:1180px;margin:0 auto;border-bottom:2px solid var(--navy)}
+nav.sections a{color:var(--navy);font-size:13px;padding:3px 9px;border:1px solid transparent;border-radius:6px}
+nav.sections a:hover{border-color:var(--gold);color:var(--gold)}
+main{max-width:1180px;margin:0 auto;padding:12px 24px 70px}
+section{margin-bottom:44px;scroll-margin-top:12px}
+h2{font-size:19px;color:var(--navy);letter-spacing:.05em;margin-bottom:6px;font-weight:600;border-bottom:2px solid var(--gold);display:inline-block;padding-bottom:2px}
+.sec-note{color:var(--muted);font-size:13px;margin-bottom:12px}
+.panel{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:16px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{color:var(--muted);text-align:left;font-weight:600;border-bottom:2px solid var(--border);padding:7px 9px;white-space:nowrap;font-size:12px}
+td{border-bottom:1px solid var(--panel2);padding:7px 9px;vertical-align:top}
+tr:hover td{background:var(--panel2)}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.kv .cell{background:var(--panel2);border:1px solid var(--border);border-radius:8px;padding:10px}
+.kv .k{color:var(--muted);font-size:12px}.kv .v{font-size:19px;margin-top:2px;color:var(--navy)}
+.empty{color:var(--muted);font-style:italic;padding:18px 4px}
+.badge{display:inline-block;padding:0 9px;border-radius:10px;border:1px solid var(--border);font-size:12px;color:var(--muted)}
+.badge.ok,.badge.verified,.badge.up,.badge.correct,.badge.acknowledged{border-color:var(--green);color:var(--green)}
+.badge.error,.badge.unverified,.badge.down,.badge.incorrect,.badge.critical{border-color:var(--red);color:var(--red)}
+.badge.warn,.badge.developing,.badge.pending,.badge.major{border-color:var(--gold);color:var(--gold)}
+.pos{color:var(--green)}.neg{color:var(--red)}
+.verif{font-size:11px;color:var(--muted)}
+.mt{color:var(--gold);font-size:11px}
+.report{background:var(--panel2);border:1px solid var(--border);border-radius:8px;padding:14px;margin-bottom:10px}
+.report .who{color:var(--navy);font-size:14px;margin-bottom:6px;font-weight:600}
+.report .narr{font-size:14px;white-space:pre-wrap}
+.report .facts{color:var(--muted);font-size:12px;margin-top:8px;white-space:pre-wrap;max-height:160px;overflow:auto;border-top:1px dashed var(--border);padding-top:6px}
+.json{color:var(--muted);font-size:12px;white-space:pre-wrap;word-break:break-all;max-width:420px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:10px}
+.card .t{color:var(--navy);font-weight:600;font-size:15px;margin-bottom:4px}
+.card .m{color:var(--muted);font-size:12.5px;white-space:pre-wrap;max-height:120px;overflow:auto}
+.card .meta{color:var(--muted);font-size:12px;margin-top:6px}
+footer{border-top:2px solid var(--navy);padding:20px 24px;max-width:1180px;margin:0 auto;color:var(--muted);font-size:12px}
+svg.spark{width:100%;height:110px}
+svg.spark polyline{fill:none;stroke:var(--navy);stroke-width:2}
+svg.map{width:100%;height:auto;background:var(--panel2);border:1px solid var(--border);border-radius:8px}
+svg.map circle{fill:var(--gold);stroke:var(--navy);stroke-width:.6;opacity:.85}
+svg.map text{font-size:10px;fill:var(--muted)}
+svg.map line.g{stroke:#c9c2ae;stroke-width:.4}
+svg.map .box{stroke:#a89f86;stroke-width:.5;fill:none}
+details{margin-bottom:8px;border:1px solid var(--border);border-radius:8px;padding:10px 14px;background:var(--panel)}
+summary{cursor:pointer;color:var(--navy);font-weight:600;font-size:14px}
+details .body{font-size:14px;white-space:pre-wrap;margin-top:8px;color:var(--text)}
+.facts-inline{font-size:12.5px;color:var(--muted);white-space:pre-wrap}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1><span class="mark">PANOPTES</span> · 全球情報</h1>
+<div class="sub">Global Intelligence, Research &amp; Strategic Analysis System · 全球情報、研究與戰略分析系統 · 非投資建議 / Not investment advice</div></div></header>
+<div class="toolbar"><button id="zh" onclick="setLang('zh')">繁體中文</button><button id="en" onclick="setLang('en')">English</button></div>
+<nav class="sections" id="nav"></nav>
+<main>
+<section id="s-overview"><h2>總覽</h2><div class="sec-note" id="intro"></div><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-news"><h2>全球新聞</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-map"><h2>全球地圖</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-regions"><h2>區域</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-topics"><h2>主題</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-events"><h2>事件追蹤</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-reports"><h2>報告</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-strategic"><h2>戰略分析</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-agents"><h2>情報官團隊</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-forecasts"><h2>預測</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-sources"><h2>來源</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-knowledge"><h2>知識圖譜</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-integration"><h2>PANOPTES × ARGUS</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-archive"><h2>檔案庫</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-admin"><h2>系統管理</h2><div class="panel"><div class="empty">…</div></div></section>
+</main>
+<footer><span id="pub"></span> · Powered by PANOPTES Core · forecasts &amp; integration events are append-only (immutable by database trigger)</footer>
+<script>
+const REPO="WenxuanXu-source/panoptes-data";
+let LANG=localStorage.getItem("panoptes_lang")||"zh";
+const I=(zh,en)=>LANG==="zh"?zh:en;
+const $=s=>document.querySelector(s);
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function num(v,d){return v==null?"—":Number(v).toLocaleString("en-US",{maximumFractionDigits:d==null?4:d})}
+function dt(v){return v?String(v).replace("T"," ").slice(0,16):"—"}
+function d8(v){return v?String(v).slice(0,10):"—"}
+async function fetchData(file){
+  const urls=[`https://raw.githubusercontent.com/${REPO}/main/data/${file}`,
+              `https://cdn.jsdelivr.net/gh/${REPO}@main/data/${file}`];
+  for(const u of urls){try{const r=await fetch(u,{cache:"no-store"});if(r.ok)return await r.json()}catch(e){}}
+  return null;
+}
+function emptyState(){return `<div class="empty">${I("尚無資料 —— 系統運行後自動填充。","No data yet — populated automatically as the system runs.")}</div>`}
+function badge(v,cls){return `<span class="badge ${esc(cls||String(v||""))}">${esc(v==null?"—":v)}</span>`}
+function renderTable(rows,cols,limit){
+  if(!Array.isArray(rows)||!rows.length)return emptyState();
+  let h="<table><tr>"+cols.map(c=>`<th>${esc(c[0])}</th>`).join("")+"</tr>";
+  for(const r of rows.slice(0,limit||120)){
+    h+="<tr>"+cols.map(c=>{
+      const v=r[c[1]],f=c[2];
+      if(f==="num")return `<td>${num(v)}</td>`;
+      if(f==="date")return `<td>${dt(v)}</td>`;
+      if(f==="d8")return `<td>${d8(v)}</td>`;
+      if(f==="badge")return `<td>${badge(v)}</td>`;
+      if(f==="arr")return `<td>${esc(Array.isArray(v)?v.join(", "):v)}</td>`;
+      if(f==="txt")return `<td style="max-width:340px">${esc(v)}</td>`;
+      return `<td>${esc(v)}</td>`;
+    }).join("")+"</tr>";
+  }
+  return h+"</table>";
+}
+async function secOverview(){
+  const st=await fetchData("status.json");
+  if(!st){$("#s-overview .panel").innerHTML=emptyState();return}
+  const rc=st.row_counts||{};
+  let h=`<div class="kv">${Object.entries(rc).map(([k,v])=>`<div class="cell"><div class="k">${esc(k)}</div><div class="v">${num(v,0)}</div></div>`).join("")}</div>`;
+  const hs=st.data_sources||{};
+  if(Object.keys(hs).length)h+=`<h3 style="font-size:14px;color:var(--navy);margin:16px 0 8px">${I("資料源健康","Source Health")}</h3>
+  <div class="kv">${Object.entries(hs).map(([k,v])=>`<div class="cell"><div class="k">${esc(k)}</div><div class="v">${badge(v.status)}</div><div class="k">${dt(v.checked_at)}</div></div>`).join("")}</div>`;
+  if(st.recent_tasks&&st.recent_tasks.length)h+=`<h3 style="font-size:14px;color:var(--navy);margin:16px 0 8px">${I("最近任務","Recent Tasks")}</h3>${renderTable(st.recent_tasks,[
+    [I("類型","Kind"),"kind",""],[I("狀態","Status"),"status","badge"],[I("完成","Finished"),"finished_at","date"]],10)}`;
+  $("#s-overview .panel").innerHTML=h;
+}
+async function secNews(){
+  const news=await fetchData("news/latest.json");
+  const rows=news||[];
+  $("#s-news .panel").innerHTML=renderTable(rows,[
+    [I("時間","Time"),"published_at","date"],
+    [I("標題","Title"),LANG==="zh"?"title_zh":"title","txt"],
+    [I("來源","Source"),"source_name",""],
+    [I("區域","Region"),"region",""],
+    [I("主題","Topics"),"topics","arr"],
+    [I("重要性","Imp."),"importance","num"],
+    [I("核實","Verification"),"verification","badge"],
+    [I("獨立來源","Indep."),"independent_sources","num"],
+  ],150);
+}
+async function secMap(){
+  const geo=await fetchData("geo/events_geo.json");
+  const rows=Array.isArray(geo)?geo:[];
+  if(!rows.length){$("#s-map .panel").innerHTML=emptyState();return}
+  const W=1140,H=520;
+  let gr="";for(let x=0;x<=360;x+=30)gr+=`<line class="g" x1="${x/360*W}" y1="0" x2="${x/360*W}" y2="${H}"/>`;
+  for(let y=-60;y<=90;y+=30)gr+=`<line class="g" x1="0" y1="${(90-y)/180*H}" x2="${W}" y2="${(90-y)/180*H}"/>`;
+  gr+=`<line class="box" x1="0" y1="0" x2="${W}" y2="${H}"/><line class="box" x1="${W}" y1="0" x2="0" y2="${H}"/>`;
+  const mk=rows.slice(0,60).map(r=>{
+    const x=(r.lon+180)/360*W,y=(90-r.lat)/180*H,rp=3+Math.min(r.importance||3,5)*1.6;
+    const ti=`${esc(r.title)} (${esc(r.status)}, imp ${num(r.importance)})`;
+    return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rp}"><title>${ti}</title></circle>`;
+  }).join("");
+  const labels=[[-95,45,"北美"],[-60,-15,"南美"],[15,50,"歐洲"],[60,50,"俄/中亞"],[110,30,"東亞"],[80,20,"南亞"],[45,22,"中東"],[20,2,"非洲"],[135,-25,"大洋洲"]];
+  const lab=labels.map(([lon,lat,t])=>{const x=(lon+180)/360*W,y=(90-lat)/180*H;return `<text x="${x}" y="${y}">${t}</text>`}).join("");
+  $("#s-map .panel").innerHTML=`<svg class="map" viewBox="0 0 ${W} ${H}">${gr}${mk}${lab}</svg>
+  <div class="sec-note" style="margin-top:8px">${I("示意圖：事件標記經度/緯度為涉及國家質心近似值（approx 標記）。","Schematic: event markers use approximate centroids of involved countries (marked approx).")}</div>`;
+}
+async function secRegions(){
+  const data=await fetchData("regions/summary.json");
+  const entries=Object.entries(data||{});
+  if(!entries.length){$("#s-regions .panel").innerHTML=emptyState();return}
+  const NAMES={north_america:"北美",latin_america:"拉丁美洲",europe:"歐洲",russia_central_asia:"俄羅斯與中亞",east_asia:"東亞",south_asia:"南亞",middle_east:"中東",africa:"非洲",oceania:"大洋洲"};
+  $("#s-regions .panel").innerHTML=entries.map(([k,v])=>`<div class="card">
+  <div class="t">${esc(NAMES[k]||k)} <span class="verif">${num(v.n,0)} ${I("篇/24h","articles/24h")} · ${num(v.countries,0)} ${I("國","countries")}</span></div>
+  ${(v.top_events||[]).map(e=>`<div class="meta">▪ ${esc(e.title)} ${badge(e.status)} <span class="verif">imp ${num(e.importance)}</span></div>`).join("")}
+  ${(!v.top_events||!v.top_events.length)?`<div class="meta">${I("（近 48h 無事件）","(no events in last 48h)")}</div>`:""}
+  </div>`).join("");
+}
+async function secTopics(){
+  const data=await fetchData("topics/summary.json");
+  const entries=Object.entries(data||{});
+  if(!entries.length){$("#s-topics .panel").innerHTML=emptyState();return}
+  $("#s-topics .panel").innerHTML=entries.map(([k,v])=>`<div class="card">
+  <div class="t">${esc(k)} <span class="verif">${num(v.n,0)} ${I("篇/24h","articles/24h")}</span></div>
+  ${(v.top_events||[]).map(e=>`<div class="meta">▪ ${esc(e.title)} ${badge(e.status)} <span class="verif">imp ${num(e.importance)}</span></div>`).join("")}
+  ${(!v.top_events||!v.top_events.length)?`<div class="meta">${I("（近 48h 無事件）","(no events in last 48h)")}</div>`:""}
+  </div>`).join("");
+}
+async function secEvents(){
+  const data=await fetchData("events/active.json");
+  const rows=Array.isArray(data)?data:[];
+  if(!rows.length){$("#s-events .panel").innerHTML=emptyState();return}
+  $("#s-events .panel").innerHTML=rows.slice(0,25).map(e=>`<div class="card">
+  <div class="t">${esc(e.title)} ${badge(e.status)} <span class="verif">#${esc(e.event_id)} · ${esc(e.region||"—")} · ${num(e.article_count,0)} ${I("篇","articles")}</span></div>
+  ${e.description?`<div class="m">${esc(e.description)}</div>`:""}
+  ${e.verified_facts&&e.verified_facts.length?`<div class="meta">✓ ${I("已核實事實","Verified facts")}：${esc(e.verified_facts.join("；"))}</div>`:""}
+  ${e.disputed_claims&&e.disputed_claims.length?`<div class="meta" style="color:var(--red)">⚡ ${I("爭議說法","Disputed claims")}：${esc(e.disputed_claims.join("；"))}</div>`:""}
+  <div class="meta">${I("置信度","Confidence")}：${esc(e.confidence||"—")} · ${I("開始","Started")} ${dt(e.started_at)} · ${I("更新","Updated")} ${dt(e.updated_at)}</div>
+  </div>`).join("");
+}
+async function secReports(){
+  const data=await fetchData("intelligence/reports.json");
+  if(!data){$("#s-reports .panel").innerHTML=emptyState();return}
+  let h="";
+  const d=data.latest_daily;
+  if(d&&typeof d==="object"){
+    h+=`<h3 style="font-size:14px;color:var(--navy);margin-bottom:8px">${I("最新日報（PART I–XII）","Latest Daily Report (Parts I–XII)")}</h3>`;
+    for(const [k,v] of Object.entries(d)){
+      if(v)h+=`<details><summary>${esc(k)}</summary><div class="body">${esc(v)}</div></details>`;
+    }
+  }
+  if(data.joint&&data.joint.length){
+    h+=`<h3 style="font-size:14px;color:var(--navy);margin:16px 0 8px">${I("PANOPTES×ARGUS 聯合報告","Joint Reports")}</h3>`;
+    for(const j of data.joint){
+      const c=j.content||{};
+      h+=`<div class="card"><div class="t">${esc(j.title||j.report_id)}</div><div class="m">${esc(c.narrative||c.summary||JSON.stringify(c))}</div><div class="meta">${dt(j.generated_at)}</div></div>`;
+    }
+  }
+  h+=`<h3 style="font-size:14px;color:var(--navy);margin:16px 0 8px">${I("報告存檔","Report Archive")}</h3>`+renderTable(data.list||[],[
+    [I("時間","Time"),"generated_at","date"],[I("類型","Kind"),"kind","badge"],[I("標題","Title"),"title",""],[I("期間","Period"),"period",""]],40);
+  $("#s-reports .panel").innerHTML=h;
+}
+async function secStrategic(){
+  const data=await fetchData("intelligence/strategic.json");
+  if(!data){$("#s-strategic .panel").innerHTML=emptyState();return}
+  let h="";
+  if(data.daily_executive)h+=`<div class="card"><div class="t">${I("執行摘要","Executive Summary")}</div><div class="m">${esc(data.daily_executive)}</div></div>`;
+  if(data.daily_strategic)h+=`<div class="card"><div class="t">${I("戰略分析","Strategic Analysis")}</div><div class="m">${esc(data.daily_strategic)}</div></div>`;
+  if(data.by_topic_7d&&data.by_topic_7d.length){
+    h+=`<div class="card"><div class="t">${I("7 日主題分布","7-day Topic Distribution")}</div><div class="kv" style="margin-top:8px">${data.by_topic_7d.map(t=>`<div class="cell"><div class="k">${esc(t.topic)}</div><div class="v">${num(t.n,0)}</div></div>`).join("")}</div></div>`;
+  }
+  if(data.trends_7d&&data.trends_7d.length>1){
+    const vals=data.trends_7d.map(r=>r.n),W=1080,H=100;
+    const mn=Math.min(...vals),mx=Math.max(...vals);
+    const pts=vals.map((v,i)=>`${(i/(vals.length-1)*W).toFixed(1)},${(H-((v-mn)/((mx-mn)||1))*H).toFixed(1)}`).join(" ");
+    h+=`<div class="card"><div class="t">${I("7 日報導量趨勢","7-day Article Volume")}</div><svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}"/></svg><div class="k" style="color:var(--muted);font-size:12px">${num(mn,0)} → ${num(mx,0)}</div></div>`;
+  }
+  if(!h)$("#s-strategic .panel").innerHTML=emptyState();else $("#s-strategic .panel").innerHTML=h;
+}
+async function secAgents(){
+  const data=await fetchData("intelligence/agents.json");
+  if(!data){$("#s-agents .panel").innerHTML=emptyState();return}
+  let h=`<h3 style="font-size:14px;color:var(--navy);margin-bottom:8px">${I("情報官團隊（26 席）","Agent Team (26 seats)")}</h3>`;
+  h+=renderTable(data.registry||[],[
+    [I("ID","ID"),"agent_id",""],[I("名稱","Name"),"name",""],[I("職類","Kind"),"kind",""],[I("區域/主題","Scope"),"region",""],[I("職責","Responsibility"),"responsibility","txt"],[I("狀態","Status"),"status","badge"]],60);
+  const reports=data.reports||[];
+  if(reports.length){
+    h+=`<h3 style="font-size:14px;color:var(--navy);margin:16px 0 8px">${I("最新分析敘述","Latest Narratives")}</h3>`;
+    for(const r of reports){
+      const body=r.narrative?`<div class="narr">${esc(r.narrative)}</div>`:`<div class="narr" style="color:var(--muted)">${I("（本次未生成敘述——僅事實記錄）","(no narrative this run — facts only)")}</div>`;
+      h+=`<div class="report"><div class="who">${esc(r.agent_id)} · ${esc(r.name||"")} ${badge(r.status)} <span style="color:var(--muted);font-size:12px;font-weight:400">${dt(r.finished_at)}</span></div>${body}</div>`;
+    }
+  }
+  $("#s-agents .panel").innerHTML=h;
+}
+async function secForecasts(){
+  const data=await fetchData("intelligence/forecasts.json");
+  if(!data){$("#s-forecasts .panel").innerHTML=emptyState();return}
+  const acc=data.accuracy||{};
+  let h=`<div class="kv">
+  <div class="cell"><div class="k">${I("總預測","Total")}</div><div class="v">${num(acc.total,0)}</div></div>
+  <div class="cell"><div class="k">${I("已評估","Evaluated")}</div><div class="v">${num(acc.evaluated,0)}</div></div>
+  <div class="cell"><div class="k">${I("命中率","Hit rate")}</div><div class="v">${acc.hit_rate==null?"—":(acc.hit_rate*100).toFixed(1)+"%"}</div></div>
+  <div class="cell"><div class="k">${I("逾期未評","Overdue")}</div><div class="v">${num(acc.overdue_unjudged,0)}</div></div>
+  </div>
+  <h3 style="font-size:14px;color:var(--navy);margin:16px 0 8px">${I("進行中預測（append-only）","Active Forecasts (append-only)")}</h3>`;
+  h+=renderTable(data.active||[],[
+    [I("聲明","Statement"),"statement","txt"],[I("機率","Prob."),"probability","num"],[I("期限","Horizon"),"horizon",""],[I("目標日","Target"),"target_date","d8"],[I("置信度","Confidence"),"confidence",""],],25);
+  h+=`<h3 style="font-size:14px;color:var(--navy);margin:16px 0 8px">${I("已評估預測","Evaluated Forecasts")}</h3>`;
+  h+=renderTable(data.evaluated||[],[
+    [I("聲明","Statement"),"statement","txt"],[I("機率","Prob."),"probability","num"],[I("結果","Outcome"),"outcome",""],[I("判定","Verdict"),"correct","badge"],[I("評估日","Evaluated"),"evaluated_at","date"]],25);
+  $("#s-forecasts .panel").innerHTML=h;
+}
+async function secSources(){
+  const data=await fetchData("sources/catalog.json");
+  const rows=(data&&data.catalog)||[];
+  if(!rows.length){$("#s-sources .panel").innerHTML=emptyState();return}
+  $("#s-sources .panel").innerHTML=renderTable(rows,[
+    [I("來源","Source"),"name",""],[I("國/區","Country"),"country",""],[I("語言","Lang"),"language",""],[I("類別","Category"),"category",""],[I("類型","Type"),"source_type",""],[I("可信度","Reliability"),"reliability","num"],[I("啟用","Enabled"),"enabled","badge"],[I("最近採集","Last"),"last_collected_at","date"]],100)+
+  `<div class="sec-note" style="margin-top:8px">${I("可信度 1–5 由目錄人工標註；自動發現來源默認 3（待人工審核）。未經核實的來源如實標註。","Reliability 1–5 is human-annotated in the catalog; auto-discovered sources default to 3 (pending review). Unverified sources are labeled honestly.")}</div>`;
+}
+async function secKnowledge(){
+  const data=await fetchData("knowledge/entities.json");
+  const graph=await fetchData("knowledge/graph.json");
+  const rows=Array.isArray(data)?data:[];
+  if(!rows.length){$("#s-knowledge .panel").innerHTML=emptyState();return}
+  let h=`<h3 style="font-size:14px;color:var(--navy);margin-bottom:8px">${I("主要實體（按提及數）","Top Entities (by mentions)")}</h3>`;
+  h+=renderTable(rows,[
+    [I("實體","Entity"),"name",""],[I("類型","Type"),"entity_type",""],[I("區域","Region"),"region",""],[I("首次","First"),"first_seen","d8"],[I("最近","Last"),"last_seen","d8"],[I("提及","Mentions"),"mentions","num"]],60);
+  const edges=(graph&&graph.edges)||[];
+  if(edges.length)h+=`<h3 style="font-size:14px;color:var(--navy);margin:16px 0 8px">${I("共現關係（知識圖譜邊）","Co-mention Edges")}</h3>`+
+    `<div class="kv" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">${edges.slice(0,40).map(e=>`<div class="cell"><div class="k">${esc(e.from_name)} — ${esc(e.to_name)}</div><div class="v" style="font-size:14px">${esc(e.relation)} · ${num(e.weight,0)}</div></div>`).join("")}</div>`;
+  $("#s-knowledge .panel").innerHTML=h;
+}
+async function secIntegration(){
+  const data=await fetchData("integration/status.json");
+  if(!data){$("#s-integration .panel").innerHTML=emptyState();return}
+  let h=`<h3 style="font-size:14px;color:var(--navy);margin-bottom:8px">${I("事件卷宗（PANOPTES → ARGUS）","Event Dossiers (PANOPTES → ARGUS)")}</h3>`;
+  h+=renderTable(data.dossiers||[],[
+    [I("卷宗","Dossier"),"dossier_id",""],[I("標題","Title"),"title","txt"],[I("金融相關","Fin. rel."),"financial_relevance","badge"],[I("狀態","Status"),"status","badge"],[I("送出","Sent"),"sent_to_argus_at","date"],[I("確認","Acked"),"argus_acked_at","date"]],20);
+  if(data.market_signals&&data.market_signals.length){
+    h+=`<h3 style="font-size:14px;color:var(--navy);margin:16px 0 8px">${I("市場信號（ARGUS → PANOPTES）","Market Signals (ARGUS → PANOPTES)")}</h3>`;
+    for(const m of data.market_signals){
+      const p=m.payload||{};
+      h+=`<div class="card"><div class="t">${dt(m.ts)} · ${esc(m.kind||"signal")} · ${esc(m.source||"")}</div><div class="facts-inline">${esc(JSON.stringify(p))}</div></div>`;
+    }
+  }
+  if(data.exchanges&&data.exchanges.length){
+    h+=`<h3 style="font-size:14px;color:var(--navy);margin:16px 0 8px">${I("交換審計","Exchange Audit")}</h3>`;
+    h+=renderTable(data.exchanges,[
+      [I("時間","Time"),"created_at","date"],[I("方向","Dir."),"direction",""],[I("類型","Kind"),"kind",""],[I("對方","Counterparty"),"counterparty",""],[I("狀態","Status"),"status","badge"]],20);
+  }
+  $("#s-integration .panel").innerHTML=h;
+}
+async function secArchive(){
+  const st=await fetchData("status.json");
+  let h=`<div class="kv">
+  <div class="cell"><div class="k">${I("資料發布","Published")}</div><div class="v" style="font-size:14px">${dt(st&&st.generated_at)}</div></div>
+  <div class="cell"><div class="k">${I("系統","System")}</div><div class="v" style="font-size:14px">${esc(st&&st.system||"—")}</div></div>
+  <div class="cell"><div class="k">${I("資料倉庫","Data Repo")}</div><div class="v" style="font-size:14px"><a href="https://github.com/${REPO}" target="_blank" rel="noopener">panoptes-data</a></div></div>
+  <div class="cell"><div class="k">${I("源碼","Source")}</div><div class="v" style="font-size:14px"><a href="https://github.com/WenxuanXu-source" target="_blank" rel="noopener">GitHub</a></div></div>
+  </div>
+  <div class="sec-note" style="margin-top:10px">${I("永久檔案層：PostgreSQL 每日 pg_dump 備份至數據盤（保留 14 份）；JSON 快照每 30 分鐘發布，git 歷史天然保留每次發布；forecasts 與 integration_events 表由資料庫觸發器強制 append-only。","Permanent archive: daily pg_dump to the data volume (14 retained); JSON snapshots published every 30 minutes with git history preserving every release; forecasts and integration_events are append-only by database trigger.")}</div>`;
+  $("#s-archive .panel").innerHTML=h;
+}
+async function secAdmin(){
+  $("#s-admin .panel").innerHTML=`<div class="kv">
+  <div class="cell"><div class="k">${I("管理介面","Admin Console")}</div><div class="v" style="font-size:14px">${I("本機 8701 埠（需密碼）","Local port 8701 (password required)")}</div></div>
+  <div class="cell"><div class="k">ARGUS×PANOPTES Bridge</div><div class="v" style="font-size:14px">${I("本機 8702 埠","Local port 8702")}</div></div>
+  </div>
+  <div class="sec-note" style="margin-top:10px">${I("管理端不經公開網站暴露；憑證存於數據盤 configuration 目錄。","Admin endpoints are not exposed via the public site; credentials live in the data volume's configuration directory.")}</div>`;
+}
+const SECTIONS=[
+  ["s-overview",I("總覽","Overview"),secOverview],
+  ["s-news",I("全球新聞","Global News"),secNews],
+  ["s-map",I("全球地圖","Global Map"),secMap],
+  ["s-regions",I("區域","Regions"),secRegions],
+  ["s-topics",I("主題","Topics"),secTopics],
+  ["s-events",I("事件追蹤","Events"),secEvents],
+  ["s-reports",I("報告","Reports"),secReports],
+  ["s-strategic",I("戰略分析","Strategic"),secStrategic],
+  ["s-agents",I("情報官團隊","Agents"),secAgents],
+  ["s-forecasts",I("預測","Forecasts"),secForecasts],
+  ["s-sources",I("來源","Sources"),secSources],
+  ["s-knowledge",I("知識圖譜","Knowledge Graph"),secKnowledge],
+  ["s-integration",I("PANOPTES×ARGUS","PANOPTES×ARGUS"),secIntegration],
+  ["s-archive",I("檔案庫","Archive"),secArchive],
+  ["s-admin",I("系統管理","System Admin"),secAdmin],
+];
+function build(){
+  document.title="PANOPTES · Global Intelligence";
+  $("#intro").textContent=I(
+    "PANOPTES 是長期自主運行的全球情報、研究與戰略分析系統：持續採集多語種新聞、跨來源核實、事件追蹤、多智能體研究與戰略預測。所有斷言附來源並區分已核實事實/未經核實/爭議說法/詮釋/假設/預測；「資訊不足」是合法結論。本系統不構成投資或政策建議。",
+    "PANOPTES is a long-running autonomous global intelligence, research and strategic analysis system: continuous multilingual collection, cross-source verification, event tracking, multi-agent research and strategic forecasting. Every claim carries provenance with strict separation of verified facts / unverified / disputed / interpretation / hypothesis / forecast; \"insufficient information\" is a valid conclusion. Not investment or policy advice.");
+  $("#nav").innerHTML=SECTIONS.map(s=>`<a href="#${s[0]}">${esc(s[1])}</a>`).join("");
+  $("#zh").className=LANG==="zh"?"on":"";$("#en").className=LANG==="en"?"on":"";
+  SECTIONS.forEach(s=>s[2]());
+  $("#pub").textContent="";
+  fetchData("status.json").then(st=>{if(st)$("#pub").textContent=(LANG==="zh"?"資料發布於 ":"Data published ")+dt(st.generated_at)+" UTC"});
+}
+function setLang(l){LANG=l;localStorage.setItem("panoptes_lang",l);location.reload()}
+build();
+</script>
+</body>
+</html>
