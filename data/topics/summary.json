@@ -1,63 +1,7 @@
 {
- "society": {
-  "topic": "society",
-  "n": 286,
-  "top_events": [
-   {
-    "event_id": 1619,
-    "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1623,
-    "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1626,
-    "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1661,
-    "title": "WHO reports fivefold increase in cyber attacks, urges vigilance",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1667,
-    "title": "Joint Leaders' statement - Violence against children: A hidden crisis of the COVID-19 pandemic",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   }
-  ]
- },
  "military": {
   "topic": "military",
-  "n": 250,
+  "n": 305,
   "top_events": [
    {
     "event_id": 1298,
@@ -117,16 +61,72 @@
    }
   ]
  },
+ "society": {
+  "topic": "society",
+  "n": 303,
+  "top_events": [
+   {
+    "event_id": 1619,
+    "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1623,
+    "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1626,
+    "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1661,
+    "title": "WHO reports fivefold increase in cyber attacks, urges vigilance",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1667,
+    "title": "Joint Leaders' statement - Violence against children: A hidden crisis of the COVID-19 pandemic",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   }
+  ]
+ },
  "politics": {
   "topic": "politics",
-  "n": 201,
+  "n": 237,
   "top_events": [
    {
     "event_id": 1371,
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 12,
+    "article_count": 13,
     "countries": [
      "AR",
      "BR",
@@ -189,7 +189,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 91,
+  "n": 100,
   "top_events": [
    {
     "event_id": 1624,
@@ -212,6 +212,16 @@
     ]
    },
    {
+    "event_id": 1852,
+    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CA"
+    ]
+   },
+   {
     "event_id": 1302,
     "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
     "importance": 2,
@@ -230,22 +240,12 @@
     "countries": [
      "DE"
     ]
-   },
-   {
-    "event_id": 1421,
-    "title": "Why your parking spot could soon cost more in Germany",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
    }
   ]
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 66,
+  "n": 92,
   "top_events": [
    {
     "event_id": 1819,
@@ -306,7 +306,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 59,
+  "n": 69,
   "top_events": [
    {
     "event_id": 1243,
@@ -364,7 +364,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 49,
+  "n": 55,
   "top_events": [
    {
     "event_id": 1618,
@@ -419,66 +419,9 @@
    }
   ]
  },
- "trade": {
-  "topic": "trade",
-  "n": 35,
-  "top_events": [
-   {
-    "event_id": 1628,
-    "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1676,
-    "title": "Ensuring continuity of TB services during the COVID-19 pandemic",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1304,
-    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ]
-   },
-   {
-    "event_id": 1363,
-    "title": "No, Israel isn’t getting ready to ban Christianity",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
-    ]
-   },
-   {
-    "event_id": 1373,
-    "title": "Can Africa build its own humanoid robots?",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "ET",
-     "KE"
-    ]
-   }
-  ]
- },
  "economics": {
   "topic": "economics",
-  "n": 32,
+  "n": 44,
   "top_events": [
    {
     "event_id": 1348,
@@ -534,9 +477,66 @@
    }
   ]
  },
+ "trade": {
+  "topic": "trade",
+  "n": 37,
+  "top_events": [
+   {
+    "event_id": 1628,
+    "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1676,
+    "title": "Ensuring continuity of TB services during the COVID-19 pandemic",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1304,
+    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   },
+   {
+    "event_id": 1363,
+    "title": "No, Israel isn’t getting ready to ban Christianity",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ]
+   },
+   {
+    "event_id": 1373,
+    "title": "Can Africa build its own humanoid robots?",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ET",
+     "KE"
+    ]
+   }
+  ]
+ },
  "finance": {
   "topic": "finance",
-  "n": 30,
+  "n": 33,
   "top_events": [
    {
     "event_id": 1475,
@@ -592,7 +592,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 21,
+  "n": 23,
   "top_events": [
    {
     "event_id": 1803,
@@ -649,7 +649,7 @@
  },
  "history": {
   "topic": "history",
-  "n": 17,
+  "n": 20,
   "top_events": [
    {
     "event_id": 1303,
