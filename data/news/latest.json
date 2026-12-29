@@ -1,0 +1,2796 @@
+[
+ {
+  "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T20:18:02+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "military",
+   "history"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T20:08:45+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+  "source_name": "UN News",
+  "published_at": "2026-12-29T20:00:00+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.225357+08:00",
+  "region": "NA",
+  "country": "US",
+  "topics": [
+   "politics",
+   "diplomacy"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Turkey : Building collapses onto highway",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/turkey-building-collapses-onto-highway",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T19:55:02+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "society"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "South Africa: SAPS Border Operation Nabs 51 Suspects",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290277.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:48:25+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "South Africa: SAHPRA Issues Recall of Heart Failure, High Blood Pressure Medication",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290276.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:47:27+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "South Africa: Fatal Crashes Claim Over 900 Lives",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290267.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:40:53+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Zimbabwe: El Ni&#xf1;o Heat Suspected in Lithium Train Derailment",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290268.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:40:53+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "South Africa: NSFAS Provides Update for Continuing Students",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290266.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:40:52+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "politics",
+   "finance",
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "South Africa: More Than 8,000 Motorists Arrested Since Beginning of Festive Season",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290265.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:40:50+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nigeria: 7 Major Plane Incidents Recorded Across Nigeria in 2026",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290264.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:40:50+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "military"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nigeria: Xejet Owerri Crash - 'Visibility Was Poor' - Eyewitnesses - As Focus Turns to Landing Systems",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290263.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:40:49+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nigeria: Govt Names 4 Owerri Plane Crash Victims, Identifies Sole Survivor",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290262.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:40:48+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "politics"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T19:39:02+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military",
+   "trade",
+   "history"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T19:37:49+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T19:37:02+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military",
+   "environment"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Thousands protest worldwide against US strikes on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261229-thousands-protest-worldwide-against-us-strikes-on-cuba",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T19:29:02+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Putin admits 'responsibility' for missile entering Finland",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T19:28:48+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military",
+   "technology",
+   "science"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Breakdancing tries to find its place in Kinshasa",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T19:22:54+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T19:21:06+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military",
+   "energy"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US strikes on Cuba divide Latin America",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-divide-latin-america",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T19:19:27+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nigeria: Police Arrest 18 Suspects Over Kidnapping, Fuel Theft, Other Crimes in Niger",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290242.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:08:10+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nigeria: Pastor Bolaji - Obinna Breaks Silence After Release, Launches $25,000 Gofundme",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290243.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:08:10+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nigeria: Ex-ACF Spokesperson Warns Against Moves to Stop Atiku From Contesting 2027 Election",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290241.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:08:08+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nigeria: Dozens Killed, Scores Injured in Niger Trailer Crash",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290240.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:08:07+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nigeria: Ahead Jan. 1 Deadline, 15 Centres Declare Readiness for CBN Data Localisation",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290239.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:08:06+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "finance"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Mozambique: Maputo National Park Enters Critical Phase of Coastal Dune Restoration",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290238.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:08:03+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "environment"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nigeria: Civil Aviation Authority Pledges Support for XEJet Crash Probe",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290237.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T19:07:39+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "technology"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "'Nobody here surrenders': Cuban president reacts to US strikes",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/nobody-here-surrenders-cuban-president-reacts-to-us-strikes",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T18:31:46+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T17:29:37+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T16:16:04+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "society"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Africa: African Leaders, Activists Reject U.S. Threat of Invasion of Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290167.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T16:00:59+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "politics",
+   "military",
+   "society"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nigeria: XEJet Embraer ERJ145 Crashes in Owerri, Four Confirmed Dead, One Rescued Alive",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290166.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T16:00:09+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Cote d'Ivoire: C&#xf4;te d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290165.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T15:55:44+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/tv-shows/sports/20261229-kylian-mbapp%C3%A9-receives-globe-soccer-award-from-idol-cristiano-ronaldo",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T15:44:45+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Mexico's Sheinbaum demands 'unconditional respect for Cuba's sovereignty' after US strikes",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/latin-america-divided-over-us-strikes-on-cuba",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T15:16:16+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military",
+   "energy"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290142.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T14:46:34+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "politics"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T14:00:03+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Africa: All of Africa Today - December 29, 2026",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290136.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T13:52:12+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "South Africa: Gauteng Braced for Severe Thunderstorms - South African News Briefs - December 29, 2026",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290135.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T13:33:32+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290110.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T13:15:34+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290078.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T13:04:42+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "environment"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Mozambique: Two Dead, 550 Houses Damaged As Storm Hits Gaza",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290075.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T12:59:36+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "South Africa: Police Probe Killings of 13 Ekurhuleni Women, but DNA Link Absent",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290066.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T12:58:25+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "politics"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Africa: Their Recovery, His Greatest Victory",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290023.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T12:39:22+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Africa: Increasing Attacks Against LGBTIQ+ People Harm Us All - UN Rights Chief",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290022.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T12:38:22+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Zambia: Zambia's Civil Society Rallies Against Bid to Scrap Presidential Term Limits",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://allafrica.com/stories/202612290020.html",
+  "source_name": "AllAfrica",
+  "published_at": "2026-12-29T12:35:47+08:00",
+  "first_seen_at": "2026-12-29T20:27:39.191743+08:00",
+  "region": "AF",
+  "country": "ZA",
+  "topics": [
+   "politics",
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T12:30:06+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T10:48:54+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "diplomacy",
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T10:25:03+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T08:47:40+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "military",
+   "society"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T08:38:49+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "diplomacy",
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T04:29:21+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Thousands rally in Europe against US strikes on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T03:19:40+08:00",
+  "first_seen_at": "2026-12-29T20:27:32.918695+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-29T02:37:22+08:00",
+  "first_seen_at": "2026-12-29T02:55:20.238355+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Damage and destruction at Cuban site after US strikes",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T02:20:01+08:00",
+  "first_seen_at": "2026-12-29T02:55:20.246458+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T02:15:48+08:00",
+  "first_seen_at": "2026-12-29T02:55:20.246458+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Russia, China request emergency UN Security Council meeting on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/politics/2242439",
+  "source_name": "TASS",
+  "published_at": "2026-12-29T02:06:03+08:00",
+  "first_seen_at": "2026-12-29T02:18:24.385471+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "politics",
+   "diplomacy"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Downing Kh-101 over Finland by Russian military would have had worse consequences — Putin",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/politics/2242457",
+  "source_name": "TASS",
+  "published_at": "2026-12-29T02:03:55+08:00",
+  "first_seen_at": "2026-12-29T02:18:24.385471+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-29T02:00:26+08:00",
+  "first_seen_at": "2026-12-29T02:18:35.276963+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Powerless and out of control: Why Trump will hate the 120th Congress",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.smh.com.au/world/north-america/powerless-and-out-of-control-why-trump-will-hate-the-120th-congress-20261229-p61oyj.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+  "source_name": "The Sydney Morning Herald",
+  "published_at": "2026-12-29T02:00:00+08:00",
+  "first_seen_at": "2026-12-29T02:18:35.367280+08:00",
+  "region": "OC",
+  "country": "AU",
+  "topics": [
+   "politics",
+   "energy"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Putin says he asked Stubb to tell Poland Russian drone was not headed there",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/politics/2242453",
+  "source_name": "TASS",
+  "published_at": "2026-12-29T01:54:05+08:00",
+  "first_seen_at": "2026-12-29T02:18:24.385471+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T01:52:55+08:00",
+  "first_seen_at": "2026-12-29T02:28:32.566243+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Virginia zoo welcomes birth of baby pygmy hippo",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-29T01:52:45+08:00",
+  "first_seen_at": "2026-12-29T02:18:35.276963+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-29T01:46:51+08:00",
+  "first_seen_at": "2026-12-29T02:18:35.276963+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "economics",
+   "finance"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-29T01:40:38+08:00",
+  "first_seen_at": "2026-12-29T02:18:35.276963+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Building in Istanbul collapses onto highway during demolition",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T01:37:18+08:00",
+  "first_seen_at": "2026-12-29T02:18:35.294014+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "society"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Prime Ministers of Russia, Azerbaijan discussed trade and economic cooperation",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/politics/2242443",
+  "source_name": "TASS",
+  "published_at": "2026-12-29T01:33:39+08:00",
+  "first_seen_at": "2026-12-29T01:44:54.032932+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "politics",
+   "economics",
+   "trade"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "IN BRIEF: Global outcry over US attack on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/world/2242429",
+  "source_name": "TASS",
+  "published_at": "2026-12-29T01:17:13+08:00",
+  "first_seen_at": "2026-12-29T01:44:54.032932+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Major airlines halt flights to Cuba after US air strikes",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T01:12:17+08:00",
+  "first_seen_at": "2026-12-29T01:45:03.778602+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "military",
+   "science"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+  "source_name": "Science Daily",
+  "published_at": "2026-12-29T01:07:57+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.220404+08:00",
+  "region": "NA",
+  "country": "US",
+  "topics": [
+   "science"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T01:07:01+08:00",
+  "first_seen_at": "2026-12-29T01:45:03.801784+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military",
+   "energy"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-29T01:05:27+08:00",
+  "first_seen_at": "2026-12-29T01:45:03.897767+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "politics",
+   "diplomacy",
+   "military",
+   "society"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Trump says Rubio discussed Cuba's future with its leadership before US strike",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/world/2242427",
+  "source_name": "TASS",
+  "published_at": "2026-12-29T01:05:18+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "military"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Situation with utility outage in Dudinka is obvious negligence, Putin says",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/society/2242421",
+  "source_name": "TASS",
+  "published_at": "2026-12-29T01:00:10+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T01:00:00+08:00",
+  "first_seen_at": "2026-12-29T01:45:03.778602+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "politics",
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T00:58:49+08:00",
+  "first_seen_at": "2026-12-29T01:45:03.778602+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Why has the US attacked Cuba, and what might happen next?",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-29T00:58:45+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.786241+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Political parties criticise India for facilitating Hasina's attempt to enter Bangladesh: BNP",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/international/political-parties-criticise-india-for-facilitating-hasinas-attempt-to-enter-bangladesh-bnp/article71866237.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-29T00:56:49+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "politics",
+   "diplomacy"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Strange distortions in cosmic light could unmask dark matter",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+  "source_name": "Science Daily",
+  "published_at": "2026-12-29T00:53:48+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.220404+08:00",
+  "region": "NA",
+  "country": "US",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T00:53:12+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US aggression against Cuba violates international law, says Lula da Silva’s adviser",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/world/2242417",
+  "source_name": "TASS",
+  "published_at": "2026-12-29T00:52:23+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "military"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-29T00:52:09+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.786241+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Nancy Guthrie’s daughter and son-in-law speaks on missing case for first time: ‘There’s no end in sight’",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-29T00:51:46+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.786241+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "U.S. strikes Cuba LIVE updates: Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-29T00:48:03+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Cuba is forced to fight on two fronts",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T00:47:59+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "energy"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Left parties condemn U.S. attack on Cuba, urge India to press Washington to halt aggression",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/national/left-parties-condemn-us-attack-on-cuba-urge-india-to-press-washington-to-halt-aggression/article71866101.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-29T00:46:42+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "military",
+   "history"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T00:45:53+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "diplomacy"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T00:45:10+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "diplomacy",
+   "military",
+   "science"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-29T00:43:36+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "No, Israel isn’t getting ready to ban Christianity",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/middle-east/20261228-israel-ready-ban-christianity",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T00:42:36+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "trade"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Trump says Cuba had 'unbelievably sophisticated' weapons",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T00:41:25+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US Congress reacts to Trump’s military attack on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T00:39:37+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Cuba: Trump issues stark warning after US airstrikes",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T00:38:37+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US attacks Cuba LIVE updates: Trump claims Cuba posed ‘direct threat’ to US and threatens ‘overwhelming attack’ if it retaliates; UN chief says strike ‘is in violation of international law’",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.smh.com.au/world/north-america/us-action-in-cuba-live-updates-trump-says-military-launches-precision-strike-in-havana-20261228-p61p21.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+  "source_name": "The Sydney Morning Herald",
+  "published_at": "2026-12-29T00:36:15+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.043597+08:00",
+  "region": "OC",
+  "country": "AU",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T00:35:06+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "politics",
+   "military",
+   "finance"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Why Cuba's economy is collapsing",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf",
+  "source_name": "Deutsche Welle",
+  "published_at": "2026-12-29T00:33:00+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.891730+08:00",
+  "region": "EU",
+  "country": "DE",
+  "topics": [
+   "diplomacy",
+   "military",
+   "economics"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-29T00:29:21+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Iran says no talks with U.S. unless sanctions lifted, naval blockade ended",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-29T00:28:46+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "diplomacy"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+  "source_name": "France 24",
+  "published_at": "2026-12-29T00:27:24+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "diplomacy",
+   "military",
+   "technology",
+   "science"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "U.S. launches military strike on Cuba, warns against retaliation",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-29T00:18:20+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-29T00:16:31+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.786241+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "energy"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-29T00:11:47+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "politics"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Powerful storms bringing heavy rain and snow to east and west US coasts",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-29T00:11:20+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.786241+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "energy",
+   "environment",
+   "society"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-29T00:06:56+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "From siege to open attack: Trump’s actions against Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/international/from-siege-to-open-attack-trumps-actions-against-cuba/article71865801.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-29T00:05:44+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US has many demands to Cuba, but won’t make them public — Trump",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/world/2242381",
+  "source_name": "TASS",
+  "published_at": "2026-12-29T00:05:40+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "politics"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-29T00:05:30+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.786241+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Sheikh Hasina cleared Indian immigration on her own passport",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/national/sheikh-hasina-cleared-indian-immigration-on-her-own-passport/article71865656.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-29T00:02:57+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "diplomacy",
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba",
+  "source_name": "France 24",
+  "published_at": "2026-12-28T23:57:54+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-28T23:54:02+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.786241+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-28T23:53:23+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US lies about offensive weapons on Cuba to justify aggression — minister",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/world/2242373",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T23:53:18+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US market opens in the red after strike on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/economy/2242377",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T23:52:07+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "military"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-28T23:49:51+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.786241+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-28T23:38:45+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.786241+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-28T23:34:24+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+  "source_name": "France 24",
+  "published_at": "2026-12-28T23:29:07+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Deliveries under state defense order grew to $100 bln in 2026 — Russia’s First Deputy PM",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/defense/2242361",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T23:25:33+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "military"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Four Hills Tournament: Women jump for the first time",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf",
+  "source_name": "Deutsche Welle",
+  "published_at": "2026-12-28T23:25:00+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.891730+08:00",
+  "region": "EU",
+  "country": "DE",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US-Cuba: A history of tensions between two neighbours",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours",
+  "source_name": "France 24",
+  "published_at": "2026-12-28T23:24:19+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "diplomacy",
+   "military",
+   "history"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "A common mineral may hold the key to shutting down gut inflammation",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+  "source_name": "Science Daily",
+  "published_at": "2026-12-28T23:23:23+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.220404+08:00",
+  "region": "NA",
+  "country": "US",
+  "topics": [
+   "society",
+   "science"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US launches strike on Cuba: What we know",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-28T23:22:57+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Trump unlikely to stop at single strike against Cuba, expert suggests",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/world/2242359",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T23:22:41+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "military"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US strikes Cuba: Military response would be 'suicide' for regime",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime",
+  "source_name": "France 24",
+  "published_at": "2026-12-28T23:22:10+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US strikes on Cuba: \"Washington is trying to find someone to negotiate with\"",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-washington-is-trying-to-find-someone-to-negotiate-with",
+  "source_name": "France 24",
+  "published_at": "2026-12-28T23:20:07+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US strikes on Cuba: Destroying drone programme is \"a pretext\"",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-destroying-drone-programme-is-a-pretext",
+  "source_name": "France 24",
+  "published_at": "2026-12-28T23:16:32+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Molniya drone can down any Ukrainian UAV, including Hornet — UAV operator",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/defense/2242349",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T23:12:32+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "military",
+   "technology"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US-Cuba: Marco Rubio's relationship with the island",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-us-cuba-marco-rubio-s-relationship-with-the-island",
+  "source_name": "France 24",
+  "published_at": "2026-12-28T23:10:27+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Death toll from conflict in Gaza rises to 75,000 — Health Ministry",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/world/2242345",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T23:06:39+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "military",
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Serbia election: Who is Radomir Saicic, the declared winner?",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
+  "source_name": "France 24",
+  "published_at": "2026-12-28T23:06:04+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Indian students detained during protest against US strike on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-28T23:04:43+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Miami’s Cuban diaspora rallies in support of Trump after US strikes on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-miami-s-cuban-diaspora-rallies-in-support-of-trump-after-us-strikes-on-cuba",
+  "source_name": "France 24",
+  "published_at": "2026-12-28T23:04:27+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+  "source_name": "France 24",
+  "published_at": "2026-12-28T23:02:35+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.875071+08:00",
+  "region": "EU",
+  "country": "FR",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-28T23:00:23+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.786241+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "politics"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
+  "source_name": "The Guardian",
+  "published_at": "2026-12-28T23:00:23+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.786241+08:00",
+  "region": "EU",
+  "country": "GB",
+  "topics": [
+   "politics",
+   "technology",
+   "society",
+   "history"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "SPK-64150 self-propelled floating crane commissioned into Russian Navy",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/defense/2242335",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T22:59:11+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "military"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Rostec’s civilian-segment revenue more than tripled over decade — CEO",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/economy/2242331",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T22:58:01+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-28T22:55:28+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "politics"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
+  "source_name": "Science Daily",
+  "published_at": "2026-12-28T22:50:22+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.220404+08:00",
+  "region": "NA",
+  "country": "US",
+  "topics": [
+   "society"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Russia to retain status as key energy supplier to India — ambassador",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/politics/2242327",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T22:48:40+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "diplomacy",
+   "energy"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "US is attempting to regain its dominance in Latin America through attacks on Cuba — expert",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/world/2242321",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T22:46:30+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "society"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Cubans in Miami celebrate US strikes on Cuba",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-28T22:45:39+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "military"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Lufthansa Group suspends flights in Havana’s airspace",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/economy/2242325",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T22:43:55+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "science"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Russia-India trade exceeds $70 bln in first 10 months of 2026 — Russian ambassador",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/politics/2242317",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T22:43:19+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "trade"
+  ],
+  "importance": 1,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Former French prime minister calls for sanctioning US over Cuba strikes",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/world/2242309",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T22:40:55+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "politics",
+   "military"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-28T22:40:10+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "politics"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Can Sudan’s war finally end in 2027?",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
+  "source_name": "Al Jazeera",
+  "published_at": "2026-12-28T22:37:38+08:00",
+  "first_seen_at": "2026-12-29T01:09:17.846604+08:00",
+  "region": "ME",
+  "country": "QA",
+  "topics": [
+   "military",
+   "energy"
+  ],
+  "importance": 4,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Trademark registration applications up 5% in 11M 2026",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://tass.com/economy/2242305",
+  "source_name": "TASS",
+  "published_at": "2026-12-28T22:36:42+08:00",
+  "first_seen_at": "2026-12-29T01:09:05.158492+08:00",
+  "region": "RC",
+  "country": "RU",
+  "topics": [
+   "military",
+   "trade"
+  ],
+  "importance": 3,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ },
+ {
+  "title": "Syria says 'nowhere near' normalisation with Israel",
+  "title_zh": null,
+  "machine_translated": false,
+  "url": "https://www.thehindu.com/news/international/syria-says-nowhere-near-normalisation-with-israel/article71865682.ece",
+  "source_name": "The Hindu",
+  "published_at": "2026-12-28T22:33:55+08:00",
+  "first_seen_at": "2026-12-29T01:09:18.001105+08:00",
+  "region": "SA",
+  "country": "IN",
+  "topics": [
+   "diplomacy"
+  ],
+  "importance": 2,
+  "verification": "reported",
+  "independent_sources": 1,
+  "original_lang": "en"
+ }
+]

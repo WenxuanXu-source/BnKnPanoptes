@@ -1,0 +1,60 @@
+{
+ "daily_strategic": "資料不足",
+ "daily_executive": "（LLM 不可用：以下各部分為資料庫事實匯總）",
+ "trends_7d": [
+  {
+   "d": "2026-12-29",
+   "n": 736
+  }
+ ],
+ "by_topic_7d": [
+  {
+   "topic": "society",
+   "n": 286
+  },
+  {
+   "topic": "military",
+   "n": 250
+  },
+  {
+   "topic": "politics",
+   "n": 201
+  },
+  {
+   "topic": "science",
+   "n": 91
+  },
+  {
+   "topic": "diplomacy",
+   "n": 66
+  },
+  {
+   "topic": "energy",
+   "n": 59
+  },
+  {
+   "topic": "technology",
+   "n": 49
+  },
+  {
+   "topic": "trade",
+   "n": 35
+  },
+  {
+   "topic": "economics",
+   "n": 32
+  },
+  {
+   "topic": "finance",
+   "n": 30
+  },
+  {
+   "topic": "environment",
+   "n": 21
+  },
+  {
+   "topic": "history",
+   "n": 17
+  }
+ ]
+}

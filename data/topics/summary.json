@@ -1,0 +1,697 @@
+{
+ "society": {
+  "topic": "society",
+  "n": 286,
+  "top_events": [
+   {
+    "event_id": 1619,
+    "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1623,
+    "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1626,
+    "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1661,
+    "title": "WHO reports fivefold increase in cyber attacks, urges vigilance",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1667,
+    "title": "Joint Leaders' statement - Violence against children: A hidden crisis of the COVID-19 pandemic",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   }
+  ]
+ },
+ "military": {
+  "topic": "military",
+  "n": 250,
+  "top_events": [
+   {
+    "event_id": 1298,
+    "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "BR",
+     "CU",
+     "GB",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1196,
+    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 1817,
+    "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AE",
+     "FR"
+    ]
+   },
+   {
+    "event_id": 1231,
+    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 4,
+    "countries": [
+     "IQ",
+     "RU",
+     "UA"
+    ]
+   },
+   {
+    "event_id": 1850,
+    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AF"
+    ]
+   }
+  ]
+ },
+ "politics": {
+  "topic": "politics",
+  "n": 201,
+  "top_events": [
+   {
+    "event_id": 1371,
+    "title": "US launches long-threatened attack on Cuban military targets",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 12,
+    "countries": [
+     "AR",
+     "BR",
+     "CA",
+     "CN",
+     "CO",
+     "CU",
+     "FR",
+     "IR",
+     "MX",
+     "RU",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1227,
+    "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "CU",
+     "RU",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1313,
+    "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 10,
+    "countries": [
+     "GE",
+     "RU",
+     "UA"
+    ]
+   },
+   {
+    "event_id": 1800,
+    "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ]
+   },
+   {
+    "event_id": 1802,
+    "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ]
+   }
+  ]
+ },
+ "science": {
+  "topic": "science",
+  "n": 91,
+  "top_events": [
+   {
+    "event_id": 1624,
+    "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1638,
+    "title": "WHO experts to travel to China",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   },
+   {
+    "event_id": 1302,
+    "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   },
+   {
+    "event_id": 1381,
+    "title": "Mukbang: The psychology of watching strangers eat",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "event_id": 1421,
+    "title": "Why your parking spot could soon cost more in Germany",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   }
+  ]
+ },
+ "diplomacy": {
+  "topic": "diplomacy",
+  "n": 66,
+  "top_events": [
+   {
+    "event_id": 1819,
+    "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CD",
+     "ET",
+     "NG",
+     "SD"
+    ]
+   },
+   {
+    "event_id": 1368,
+    "title": "US-Cuba: A history of tensions between two neighbours",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ]
+   },
+   {
+    "event_id": 1434,
+    "title": "EU sanctions bar Russia's flag and anthem at sports events",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "DE",
+     "RU"
+    ]
+   },
+   {
+    "event_id": 1531,
+    "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IQ",
+     "IR"
+    ]
+   },
+   {
+    "event_id": 1593,
+    "title": "UN envoy urges stronger protection for children caught in armed conflict",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ]
+   }
+  ]
+ },
+ "energy": {
+  "topic": "energy",
+  "n": 59,
+  "top_events": [
+   {
+    "event_id": 1243,
+    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "CN",
+     "IN",
+     "RU"
+    ]
+   },
+   {
+    "event_id": 1306,
+    "title": "Powerful storms bringing heavy rain and snow to east and west US coasts",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1417,
+    "title": "Can Peruvians force a German energy giant to pay for climate risks?",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "event_id": 1305,
+    "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
+    ]
+   },
+   {
+    "event_id": 1340,
+    "title": "Cuba is forced to fight on two fronts",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ]
+   }
+  ]
+ },
+ "technology": {
+  "topic": "technology",
+  "n": 49,
+  "top_events": [
+   {
+    "event_id": 1618,
+    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1621,
+    "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1247,
+    "title": "Russia-India ties progressing, despite Western pressure — ambassador",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "IN",
+     "RU"
+    ]
+   },
+   {
+    "event_id": 1308,
+    "title": "Bakers bemoan impossible cake designs inspired by AI",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1419,
+    "title": "Is China's AI boom starting to show signs of being a bubble?",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   }
+  ]
+ },
+ "trade": {
+  "topic": "trade",
+  "n": 35,
+  "top_events": [
+   {
+    "event_id": 1628,
+    "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1676,
+    "title": "Ensuring continuity of TB services during the COVID-19 pandemic",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1304,
+    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   },
+   {
+    "event_id": 1363,
+    "title": "No, Israel isn’t getting ready to ban Christianity",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ]
+   },
+   {
+    "event_id": 1373,
+    "title": "Can Africa build its own humanoid robots?",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ET",
+     "KE"
+    ]
+   }
+  ]
+ },
+ "economics": {
+  "topic": "economics",
+  "n": 32,
+  "top_events": [
+   {
+    "event_id": 1348,
+    "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "FI",
+     "RU",
+     "UA"
+    ]
+   },
+   {
+    "event_id": 1804,
+    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1311,
+    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1446,
+    "title": "How China's WTO membership changed global trade forever",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   },
+   {
+    "event_id": 1452,
+    "title": "Soaring prices: Can central banks bring inflation under control?",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ]
+   }
+  ]
+ },
+ "finance": {
+  "topic": "finance",
+  "n": 30,
+  "top_events": [
+   {
+    "event_id": 1475,
+    "title": "US green energy booms, defying Trump rollbacks",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "event_id": 1385,
+    "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
+    ]
+   },
+   {
+    "event_id": 1401,
+    "title": "How AI is raising cybersecurity risks for digital banking",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "event_id": 1413,
+    "title": "Are Serbia and the EU turning a new page?",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "event_id": 1700,
+    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ]
+   }
+  ]
+ },
+ "environment": {
+  "topic": "environment",
+  "n": 21,
+  "top_events": [
+   {
+    "event_id": 1803,
+    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1500,
+    "title": "13 dead in Bolivia in El Nino-linked heat wave",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "BO",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1523,
+    "title": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "EC"
+    ]
+   },
+   {
+    "event_id": 1834,
+    "title": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SO"
+    ]
+   },
+   {
+    "event_id": 1389,
+    "title": "Are plastic-free coffee pods better for the planet or just marketing?",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   }
+  ]
+ },
+ "history": {
+  "topic": "history",
+  "n": 17,
+  "top_events": [
+   {
+    "event_id": 1303,
+    "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN",
+     "SG"
+    ]
+   },
+   {
+    "event_id": 1378,
+    "title": "Beau Greaves: History-making darts player aiming for world title",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "event_id": 1442,
+    "title": "Nazis in video games: What they can teach us about history",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "event_id": 1469,
+    "title": "Ford's long history of car production in Germany comes to an end",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   }
+  ]
+ }
+}

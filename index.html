@@ -98,7 +98,8 @@ function num(v,d){return v==null?"—":Number(v).toLocaleString("en-US",{maximum
 function dt(v){return v?String(v).replace("T"," ").slice(0,16):"—"}
 function d8(v){return v?String(v).slice(0,10):"—"}
 async function fetchData(file){
-  const urls=[`https://raw.githubusercontent.com/${REPO}/main/data/${file}`,
+  const urls=[`./data/${file}`,
+              `https://raw.githubusercontent.com/${REPO}/main/data/${file}`,
               `https://cdn.jsdelivr.net/gh/${REPO}@main/data/${file}`];
   for(const u of urls){try{const r=await fetch(u,{cache:"no-store"});if(r.ok)return await r.json()}catch(e){}}
   return null;
