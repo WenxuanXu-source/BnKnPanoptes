@@ -1,313 +1,23 @@
 [
  {
-  "event_id": 1866,
-  "title": "Russian budget approval performed at professional level — Putin",
-  "description": "Russian budget approval performed at professional level — Putin（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:38:18+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2292,
+  "title": "How Canada is turning its cultural hits into a soft power play",
+  "description": "How Canada is turning its cultural hits into a soft power play（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-29T08:08:40+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "RU"
-  ],
-  "category": "economics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242795",
-    "fact": "Russian budget approval performed at professional level — Putin",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1867,
-  "title": "Hungarian NGO calls on Magyar to withdraw from ‘military Schengen’ agreement",
-  "description": "Hungarian NGO calls on Magyar to withdraw from ‘military Schengen’ agreement（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T21:04:41+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "HU",
-   "MD",
-   "UA"
-  ],
-  "category": "diplomacy",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242861",
-    "fact": "Hungarian NGO calls on Magyar to withdraw from ‘military Schengen’ agreement",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1868,
-  "title": "Prices of precious metals futures growing",
-  "description": "Prices of precious metals futures growing（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T21:03:17+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242859",
-    "fact": "Prices of precious metals futures growing",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1869,
-  "title": "Iran detained two foreign vessels with 60,000 smuggled fuel on board",
-  "description": "Iran detained two foreign vessels with 60,000 smuggled fuel on board（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:44:04+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "IR"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242839",
-    "fact": "Iran detained two foreign vessels with 60,000 smuggled fuel on board",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1870,
-  "title": "Diaz-Canel thanks Mexico for support amid US aggression against Cuba",
-  "description": "Diaz-Canel thanks Mexico for support amid US aggression against Cuba（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:29:57+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU",
-   "MX"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242823",
-    "fact": "Diaz-Canel thanks Mexico for support amid US aggression against Cuba",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1871,
-  "title": "Kamaz boosted exports by 20% over 9M 2026 — CEO",
-  "description": "Kamaz boosted exports by 20% over 9M 2026 — CEO（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:24:13+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "trade",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242821",
-    "fact": "Kamaz boosted exports by 20% over 9M 2026 — CEO",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1872,
-  "title": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson",
-  "description": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:20:53+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "GB",
-   "UA"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242819",
-    "fact": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1873,
-  "title": "Deeper confrontation between the US and Cuba may entail petroleum products price hike",
-  "description": "Deeper confrontation between the US and Cuba may entail petroleum products price hike（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:19:15+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
+   "CA"
   ],
   "category": "energy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242817",
-    "fact": "Deeper confrontation between the US and Cuba may entail petroleum products price hike",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1874,
-  "title": "Russia, US need to advance efforts toward resuming direct air travel — MFA",
-  "description": "Russia, US need to advance efforts toward resuming direct air travel — MFA（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:07:53+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242807",
-    "fact": "Russia, US need to advance efforts toward resuming direct air travel — MFA",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1875,
-  "title": "Five people, two children among them, injured in Ukrainian attack on LPR",
-  "description": "Five people, two children among them, injured in Ukrainian attack on LPR（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:06:35+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "UA"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242811",
-    "fact": "Five people, two children among them, injured in Ukrainian attack on LPR",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1876,
-  "title": "Thirteen civilians evacuated from environs of Kupyansk, Kharkov Region — administration",
-  "description": "Thirteen civilians evacuated from environs of Kupyansk, Kharkov Region — administration（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:02:48+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242809",
-    "fact": "Thirteen civilians evacuated from environs of Kupyansk, Kharkov Region — administration",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1877,
-  "title": "US strikes destroy or damage eight buildings in Cuba — NYT",
-  "description": "US strikes destroy or damage eight buildings in Cuba — NYT（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:58:27+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242805",
-    "fact": "US strikes destroy or damage eight buildings in Cuba — NYT",
+    "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+    "fact": "How Canada is turning its cultural hits into a soft power play",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -316,311 +26,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1878,
-  "title": "Senior Russian diplomat speaks on Sarmat ICBM system, arms control",
-  "description": "Senior Russian diplomat speaks on Sarmat ICBM system, arms control（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:53:17+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2293,
+  "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+  "description": "El Niño-linked heatwave in Bolivia kills 13, president says（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-27T21:34:38+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242803",
-    "fact": "Senior Russian diplomat speaks on Sarmat ICBM system, arms control",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1879,
-  "title": "Russian economy and political system show their resilience — Putin",
-  "description": "Russian economy and political system show their resilience — Putin（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:29:13+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242789",
-    "fact": "Russian economy and political system show their resilience — Putin",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1880,
-  "title": "Moscow open to dialogue with Tokyo, Japan has to reject anti-Russian course first — MFA",
-  "description": "Moscow open to dialogue with Tokyo, Japan has to reject anti-Russian course first — MFA（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:22:16+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "JP",
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242787",
-    "fact": "Moscow open to dialogue with Tokyo, Japan has to reject anti-Russian course first — MFA",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1881,
-  "title": "Kazakhstan’s GDP approaches $400 bln in 2026",
-  "description": "Kazakhstan’s GDP approaches $400 bln in 2026（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:07:10+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "KZ"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242783",
-    "fact": "Kazakhstan’s GDP approaches $400 bln in 2026",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1882,
-  "title": "Russian Embassy in UK warns of inevitable consequences of confiscating Russia’s assets",
-  "description": "Russian Embassy in UK warns of inevitable consequences of confiscating Russia’s assets（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:00:45+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "diplomacy",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242779",
-    "fact": "Russian Embassy in UK warns of inevitable consequences of confiscating Russia’s assets",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1883,
-  "title": "Russian savings market to grow by 10% in 2027 — experts",
-  "description": "Russian savings market to grow by 10% in 2027 — experts（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:51:09+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "economics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242775",
-    "fact": "Russian savings market to grow by 10% in 2027 — experts",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1884,
-  "title": "Ukraine’s drone tech development has slowed — expert",
-  "description": "Ukraine’s drone tech development has slowed — expert（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:39:37+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "UA"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/defense/2242767",
-    "fact": "Ukraine’s drone tech development has slowed — expert",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1885,
-  "title": "Russia remains committed to notifying US of intercontinental missile launches — MFA",
-  "description": "Russia remains committed to notifying US of intercontinental missile launches — MFA（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:32:56+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242763",
-    "fact": "Russia remains committed to notifying US of intercontinental missile launches — MFA",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1886,
-  "title": "Thousands rally in Havana to condemn US attack on Cuba",
-  "description": "Thousands rally in Havana to condemn US attack on Cuba（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:20:27+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242751",
-    "fact": "Thousands rally in Havana to condemn US attack on Cuba",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1887,
-  "title": "Russia rules out aggressive deployment of Sarmat systems but 'keeps powder dry' — diplomat",
-  "description": "Russia rules out aggressive deployment of Sarmat systems but 'keeps powder dry' — diplomat（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:18:59+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "diplomacy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242749",
-    "fact": "Russia rules out aggressive deployment of Sarmat systems but 'keeps powder dry' — diplomat",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1888,
-  "title": "UN puts number of displaced Yemenis since August at almost 450,000",
-  "description": "UN puts number of displaced Yemenis since August at almost 450,000（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:10:52+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242747",
-    "fact": "UN puts number of displaced Yemenis since August at almost 450,000",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1889,
-  "title": "Russia hopes for resumption of arms control dialogue with US — MFA",
-  "description": "Russia hopes for resumption of arms control dialogue with US — MFA（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:09:30+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
+   "BO"
   ],
   "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/politics/2242745",
-    "fact": "Russia hopes for resumption of arms control dialogue with US — MFA",
+    "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+    "fact": "El Niño-linked heatwave in Bolivia kills 13, president says",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -629,24 +52,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1890,
-  "title": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
-  "description": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:48:26+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2294,
+  "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+  "description": "Funeral held for Hezbollah commander killed in Israeli strike（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-28T01:51:10+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "RU"
+   "IL"
   ],
-  "category": "trade",
-  "importance": 1,
+  "category": "politics",
+  "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/economy/2242737",
-    "fact": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "fact": "Funeral held for Hezbollah commander killed in Israeli strike",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -655,24 +78,102 @@
   "article_count": 1
  },
  {
-  "event_id": 1891,
-  "title": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage",
-  "description": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:46:12+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2295,
+  "title": "Putin admits Russian cruise missile entered Finnish airspace",
+  "description": "Putin admits Russian cruise missile entered Finnish airspace（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-29T04:03:17+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
    "RU"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+    "fact": "Putin admits Russian cruise missile entered Finnish airspace",
+    "lang": "en",
+    "source": "BBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2296,
+  "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+  "description": "Organisers detained after 21 die at Tiakola concert crush in Cameroon（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-28T09:13:42+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "CM"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+    "fact": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "lang": "en",
+    "source": "BBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2516,
+  "title": "Remember the Maine",
+  "description": "Remember the Maine（來源：The Atlantic，原文語言：en）",
+  "started_at": "2026-12-29T06:59:32+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theatlantic.com/ideas/2026/12/cuba-maine/689988/?utm_source=feed",
+    "fact": "Remember the Maine",
+    "lang": "en",
+    "source": "The Atlantic",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2297,
+  "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+  "description": "Record Himalayan snow and rain raises threat of avalanches and landslides（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-28T06:37:54+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
   ],
   "category": "society",
-  "importance": 1,
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/defense/2242733",
-    "fact": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage",
+    "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "fact": "Record Himalayan snow and rain raises threat of avalanches and landslides",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -681,24 +182,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1892,
-  "title": "Russia harbors no illusions about prospects for economic cooperation with US — MFA",
-  "description": "Russia harbors no illusions about prospects for economic cooperation with US — MFA（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:38:51+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2298,
+  "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+  "description": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-27T16:33:11+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "RU"
+   "CU"
   ],
   "category": "politics",
-  "importance": 1,
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/politics/2242719",
-    "fact": "Russia harbors no illusions about prospects for economic cooperation with US — MFA",
+    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "fact": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -707,24 +208,76 @@
   "article_count": 1
  },
  {
-  "event_id": 1893,
-  "title": "Deputy foreign minister hopes Russia will achieve special operation goals in 2027",
-  "description": "Deputy foreign minister hopes Russia will achieve special operation goals in 2027（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:37:44+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2299,
+  "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+  "description": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-29T03:00:14+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "RU"
+   "GB"
+  ],
+  "category": "finance",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+    "fact": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+    "lang": "en",
+    "source": "BBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2300,
+  "title": "Historic Paris BHV department store closes after 170 years",
+  "description": "Historic Paris BHV department store closes after 170 years（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-28T00:09:39+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+    "fact": "Historic Paris BHV department store closes after 170 years",
+    "lang": "en",
+    "source": "BBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2301,
+  "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+  "description": "Scores injured as pro-Netanyahu protesters clash with Israeli police（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-27T17:13:58+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "IL"
   ],
   "category": "politics",
-  "importance": 1,
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/politics/2242717",
-    "fact": "Deputy foreign minister hopes Russia will achieve special operation goals in 2027",
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "fact": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -733,52 +286,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1894,
-  "title": "Cambodia, Thailand agree to continue efforts to resolve border conflict",
-  "description": "Cambodia, Thailand agree to continue efforts to resolve border conflict（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:15:36+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2302,
+  "title": "How we got here: 7 moments that explain US-Cuba relations",
+  "description": "How we got here: 7 moments that explain US-Cuba relations（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-29T03:52:02+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "CN",
-   "KH",
-   "TH"
-  ],
-  "category": "diplomacy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242695",
-    "fact": "Cambodia, Thailand agree to continue efforts to resolve border conflict",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1895,
-  "title": "Munich conference chair warns of risk of unintentional escalation in Europe",
-  "description": "Munich conference chair warns of risk of unintentional escalation in Europe（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:06:38+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "UA"
+   "CU"
   ],
   "category": "military",
   "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242681",
-    "fact": "Munich conference chair warns of risk of unintentional escalation in Europe",
+    "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+    "fact": "How we got here: 7 moments that explain US-Cuba relations",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -787,183 +312,76 @@
   "article_count": 1
  },
  {
-  "event_id": 1896,
-  "title": "Expedition 74 sets record for number of cakes made on ISS — Russian cosmonaut",
-  "description": "Expedition 74 sets record for number of cakes made on ISS — Russian cosmonaut（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:57:17+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/science/2242677",
-    "fact": "Expedition 74 sets record for number of cakes made on ISS — Russian cosmonaut",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1897,
-  "title": "SJ-100 completes key flights under certification testing program",
-  "description": "SJ-100 completes key flights under certification testing program（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:54:10+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242675",
-    "fact": "SJ-100 completes key flights under certification testing program",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1898,
-  "title": "Democrats in Congress weighing measures to respond to Trump’s action on Cuba — Axios",
-  "description": "Democrats in Congress weighing measures to respond to Trump’s action on Cuba — Axios（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:30:52+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2303,
+  "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+  "description": "Democrats push war powers measure after Trump's strikes on Cuba（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-29T09:41:10+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
    "CU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242669",
-    "fact": "Democrats in Congress weighing measures to respond to Trump’s action on Cuba — Axios",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1899,
-  "title": "US, Cuba discuss possible departure of diplomatic personnel from Havana — State Department",
-  "description": "US, Cuba discuss possible departure of diplomatic personnel from Havana — State Department（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:26:03+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "diplomacy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242665",
-    "fact": "US, Cuba discuss possible departure of diplomatic personnel from Havana — State Department",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1900,
-  "title": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry",
-  "description": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:25:35+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/defense/2242667",
-    "fact": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1234,
-  "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
-  "description": "US attack on Cuba could be precursor to new strikes against Iran, expert says（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T20:04:26+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU",
-   "IR",
-   "US"
   ],
   "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242219",
-    "fact": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+    "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "fact": "Democrats push war powers measure after Trump's strikes on Cuba",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 7
+  "article_count": 1
  },
  {
-  "event_id": 1901,
-  "title": "Intelligence from Venezuela helped US lay groundwork for attack on Cuba, daily says",
-  "description": "Intelligence from Venezuela helped US lay groundwork for attack on Cuba, daily says（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:04:31+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2304,
+  "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+  "description": "Bombs and severed ties: What's next after US strikes on Cuba?（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-29T09:01:47+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "CU",
-   "VE"
+   "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+    "fact": "Bombs and severed ties: What's next after US strikes on Cuba?",
+    "lang": "en",
+    "source": "BBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2305,
+  "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+  "description": "Cuban drone pictures shared by US 'underwhelming' - analyst（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-28T22:47:15+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
   ],
   "category": "military",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242659",
-    "fact": "Intelligence from Venezuela helped US lay groundwork for attack on Cuba, daily says",
+    "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+    "fact": "Cuban drone pictures shared by US 'underwhelming' - analyst",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -972,24 +390,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1902,
-  "title": "Roscosmos increases share of revenue from civilian products to 25%",
-  "description": "Roscosmos increases share of revenue from civilian products to 25%（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:50:44+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2306,
+  "title": "Why has the US launched an attack on Cuba?",
+  "description": "Why has the US launched an attack on Cuba?（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-28T22:19:07+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "RU"
+   "CU"
   ],
-  "category": "science",
-  "importance": 1,
+  "category": "society",
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/science/2242657",
-    "fact": "Roscosmos increases share of revenue from civilian products to 25%",
+    "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+    "fact": "Why has the US launched an attack on Cuba?",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -998,104 +416,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1903,
-  "title": "Russian forces maintain strategic initiative in special op area throughout 2026 — expert",
-  "description": "Russian forces maintain strategic initiative in special op area throughout 2026 — expert（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:46:56+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242655",
-    "fact": "Russian forces maintain strategic initiative in special op area throughout 2026 — expert",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1904,
-  "title": "Offshore output accounts for 4% of total oil production in Russia in 2026 — minister",
-  "description": "Offshore output accounts for 4% of total oil production in Russia in 2026 — minister（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:45:26+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242653",
-    "fact": "Offshore output accounts for 4% of total oil production in Russia in 2026 — minister",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1231,
-  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-  "description": "Russian troops liberate two communities in Ukraine operation over past day — top brass（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T20:24:37+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "IQ",
-   "RU",
-   "UA"
-  ],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242225",
-    "fact": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 12
- },
- {
-  "event_id": 1905,
-  "title": "Drone photos shared by Trump cannot substantiate claims of threat from Cuba — expert",
-  "description": "Drone photos shared by Trump cannot substantiate claims of threat from Cuba — expert（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:36:38+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2307,
+  "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+  "description": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-29T10:49:28+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
    "CU"
   ],
   "category": "military",
-  "importance": 1,
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242651",
-    "fact": "Drone photos shared by Trump cannot substantiate claims of threat from Cuba — expert",
+    "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+    "fact": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -1104,24 +442,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1906,
-  "title": "Russian stocks down as main trading session opens",
-  "description": "Russian stocks down as main trading session opens（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:31:40+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2308,
+  "title": "Why has the US struck Cuba and what do we know so far?",
+  "description": "Why has the US struck Cuba and what do we know so far?（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-29T13:18:53+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "RU"
+   "CU"
   ],
-  "category": "finance",
-  "importance": 1,
+  "category": "military",
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/economy/2242645",
-    "fact": "Russian stocks down as main trading session opens",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "fact": "Why has the US struck Cuba and what do we know so far?",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -1130,76 +468,53 @@
   "article_count": 1
  },
  {
-  "event_id": 1907,
-  "title": "Slovak PM’s visit to Russia unrelated to invitation for Europeans to come — Kremlin",
-  "description": "Slovak PM’s visit to Russia unrelated to invitation for Europeans to come — Kremlin（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:21:18+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 1819,
+  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+  "description": "Sudan hits out at Ethiopia over RSF cross-border attacks（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-29T08:38:49+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "RU"
+   "CD",
+   "ET",
+   "NG",
+   "SD"
   ],
   "category": "diplomacy",
-  "importance": 1,
+  "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/politics/2242641",
-    "fact": "Slovak PM’s visit to Russia unrelated to invitation for Europeans to come — Kremlin",
+    "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+    "fact": "Sudan hits out at Ethiopia over RSF cross-border attacks",
     "lang": "en",
-    "source": "TASS",
+    "source": "France 24",
     "status": "reported"
    }
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 1
+  "article_count": 2
  },
  {
-  "event_id": 1908,
-  "title": "Qatari LNG tanker Bu Samra attacked in Strait of Hormuz",
-  "description": "Qatari LNG tanker Bu Samra attacked in Strait of Hormuz（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:16:23+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2309,
+  "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+  "description": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-27T08:03:03+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "RU"
+   "GB"
   ],
-  "category": "energy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242643",
-    "fact": "Qatari LNG tanker Bu Samra attacked in Strait of Hormuz",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1909,
-  "title": "UAC delivers batch of new Su-35S fighter jets to Russian Aerospace Forces — Rostec",
-  "description": "UAC delivers batch of new Su-35S fighter jets to Russian Aerospace Forces — Rostec（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T14:57:42+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "military",
+  "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/defense/2242637",
-    "fact": "UAC delivers batch of new Su-35S fighter jets to Russian Aerospace Forces — Rostec",
+    "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+    "fact": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -1208,24 +523,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1910,
-  "title": "US strike on Havana could strengthen Cuban unity, experts say",
-  "description": "US strike on Havana could strengthen Cuban unity, experts say（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T14:53:55+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2310,
+  "title": "Korean food is having a global moment - but is struggling at home",
+  "description": "Korean food is having a global moment - but is struggling at home（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-27T07:05:52+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "CU"
+   "KR"
   ],
-  "category": "military",
+  "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242635",
-    "fact": "US strike on Havana could strengthen Cuban unity, experts say",
+    "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+    "fact": "Korean food is having a global moment - but is struggling at home",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -1234,24 +549,50 @@
   "article_count": 1
  },
  {
-  "event_id": 1911,
-  "title": "Kaliningrad governor calls Western remarks on region provocations",
-  "description": "Kaliningrad governor calls Western remarks on region provocations（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T14:15:53+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2311,
+  "title": "Serbia's student-led movement declares victory in presidential election",
+  "description": "Serbia's student-led movement declares victory in presidential election（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-28T11:10:33+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "RU"
+   "RS"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "fact": "Serbia's student-led movement declares victory in presidential election",
+    "lang": "en",
+    "source": "BBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2312,
+  "title": "One dead and five injured after California Sikh temple shooting",
+  "description": "One dead and five injured after California Sikh temple shooting（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-29T22:27:41+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
   ],
   "category": "society",
-  "importance": 1,
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/politics/2242623",
-    "fact": "Kaliningrad governor calls Western remarks on region provocations",
+    "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+    "fact": "One dead and five injured after California Sikh temple shooting",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -1260,185 +601,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1912,
-  "title": "US strikes four warehouses in Cuba, destroys two — newspaper",
-  "description": "US strikes four warehouses in Cuba, destroys two — newspaper（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T14:06:53+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2532,
+  "title": "Can Americans Still Talk About History?",
+  "description": "Can Americans Still Talk About History?（來源：The Atlantic，原文語言：en）",
+  "started_at": "2026-12-29T21:00:00+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "NA",
   "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242619",
-    "fact": "US strikes four warehouses in Cuba, destroys two — newspaper",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1913,
-  "title": "Serbian PM candidate calls claims about Russian sabotage in Europe propaganda",
-  "description": "Serbian PM candidate calls claims about Russian sabotage in Europe propaganda（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T13:16:45+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242609",
-    "fact": "Serbian PM candidate calls claims about Russian sabotage in Europe propaganda",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1914,
-  "title": "At least three US military aircraft near Cuba’s air borders",
-  "description": "At least three US military aircraft near Cuba’s air borders（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T13:07:35+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242607",
-    "fact": "At least three US military aircraft near Cuba’s air borders",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1915,
-  "title": "Serbia’s PM candidate opposes military supplies to Ukraine",
-  "description": "Serbia’s PM candidate opposes military supplies to Ukraine（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T12:58:49+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RS",
-   "UA"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242601",
-    "fact": "Serbia’s PM candidate opposes military supplies to Ukraine",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1220,
-  "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
-  "description": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T21:45:43+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "RU",
    "US"
   ],
-  "category": "diplomacy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242263",
-    "fact": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 10
- },
- {
-  "event_id": 1916,
-  "title": "US diplomats can leave Cuba within 96 hours on military aircraft — TV",
-  "description": "US diplomats can leave Cuba within 96 hours on military aircraft — TV（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T12:38:33+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "diplomacy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242597",
-    "fact": "US diplomats can leave Cuba within 96 hours on military aircraft — TV",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1917,
-  "title": "Intelligence to give Congress justification for strike against Cuba — representative to UN",
-  "description": "Intelligence to give Congress justification for strike against Cuba — representative to UN（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T12:27:27+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
+  "category": "history",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242595",
-    "fact": "Intelligence to give Congress justification for strike against Cuba — representative to UN",
+    "url": "https://www.theatlantic.com/podcasts/2026/12/can-americans-still-talk-about-history/689903/?utm_source=feed",
+    "fact": "Can Americans Still Talk About History?",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Atlantic",
     "status": "reported"
    }
   ],
@@ -1447,25 +627,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1919,
-  "title": "Wang Yi calls Taiwan question China’s red line",
-  "description": "Wang Yi calls Taiwan question China’s red line（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T11:59:06+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2313,
+  "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+  "description": "Ukrainian pilot among four killed in plane crash near Nigerian airport（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-29T21:52:30+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "CN",
-   "TW"
+   "UA"
   ],
-  "category": "politics",
-  "importance": 1,
+  "category": "society",
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242591",
-    "fact": "Wang Yi calls Taiwan question China’s red line",
+    "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+    "fact": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -1474,24 +653,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1920,
-  "title": "China to continue to develop constructive and stable relations with US — Wang Yi",
-  "description": "China to continue to develop constructive and stable relations with US — Wang Yi（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T11:49:08+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2314,
+  "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+  "description": "Pope welcomes Chow Chow puppy Max to Vatican（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-29T19:19:52+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
-   "CN"
+   "GB"
   ],
-  "category": "politics",
-  "importance": 1,
+  "category": "society",
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242589",
-    "fact": "China to continue to develop constructive and stable relations with US — Wang Yi",
+    "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "fact": "Pope welcomes Chow Chow puppy Max to Vatican",
     "lang": "en",
-    "source": "TASS",
+    "source": "BBC News",
     "status": "reported"
    }
   ],
@@ -1500,12 +679,377 @@
   "article_count": 1
  },
  {
-  "event_id": 1921,
-  "title": "US to continue its attempts to destabilize Cuba, including through CIA — activist",
-  "description": "US to continue its attempts to destabilize Cuba, including through CIA — activist（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T11:39:00+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2315,
+  "title": "Japan executes man who stabbed 19 people to death in a care home",
+  "description": "Japan executes man who stabbed 19 people to death in a care home（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-28T15:15:27+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "JP"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+    "fact": "Japan executes man who stabbed 19 people to death in a care home",
+    "lang": "en",
+    "source": "BBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2316,
+  "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+  "description": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T13:53:47+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "AU"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+    "fact": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2317,
+  "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+  "description": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T12:57:00+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "AU"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
+    "fact": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2318,
+  "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+  "description": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T17:24:16+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "AU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+    "fact": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2319,
+  "title": "UK electric car charger rollout slows for second year in a row",
+  "description": "UK electric car charger rollout slows for second year in a row（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T22:00:53+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
+    "fact": "UK electric car charger rollout slows for second year in a row",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2320,
+  "title": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide",
+  "description": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T21:55:27+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
+    "fact": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2321,
+  "title": "People aged 65 and over projected to outnumber children in UK next year for first time",
+  "description": "People aged 65 and over projected to outnumber children in UK next year for first time（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T21:01:56+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+    "fact": "People aged 65 and over projected to outnumber children in UK next year for first time",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2322,
+  "title": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
+  "description": "Suspension of refugee family reunions cost my girl her life, says UK-based father（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T21:00:54+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
+    "fact": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2323,
+  "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+  "description": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T20:04:52+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "science",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+    "fact": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2324,
+  "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+  "description": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T19:00:51+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+    "fact": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2325,
+  "title": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
+  "description": "Odd man out? Vance keeps low profile over Trump’s Cuba attack（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T18:00:48+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack",
+    "fact": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2326,
+  "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
+  "description": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T21:28:39+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+    "fact": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2327,
+  "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
+  "description": "Woman fatally shot by Oregon police officer was unarmed, authorities say（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T22:19:13+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
+    "fact": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1307,
+  "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+  "description": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T20:18:18+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "AU",
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+    "fact": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 2
+ },
+ {
+  "event_id": 2328,
+  "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+  "description": "Misinformation quickly circulates online in hours after US attack on Cuba（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T21:00:54+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
    "CU"
   ],
@@ -1514,10 +1058,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242583",
-    "fact": "US to continue its attempts to destabilize Cuba, including through CIA — activist",
+    "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+    "fact": "Misinformation quickly circulates online in hours after US attack on Cuba",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Guardian",
     "status": "reported"
    }
   ],
@@ -1526,24 +1070,131 @@
   "article_count": 1
  },
  {
-  "event_id": 1922,
-  "title": "New US strikes on Cuba highly likely in coming days — analyst",
-  "description": "New US strikes on Cuba highly likely in coming days — analyst（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T11:24:49+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2329,
+  "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+  "description": "Experts and officials question what’s next after Trump’s strikes on Cuba（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T21:00:54+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
   "countries": [
    "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+    "fact": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2330,
+  "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+  "description": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T16:56:50+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "AU"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+    "fact": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2331,
+  "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+  "description": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T19:09:31+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EU",
+  "countries": [
+   "CU",
+   "FI"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+    "fact": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2332,
+  "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+  "description": "Britain cannot support US strike on Cuba, Foreign Secretary says（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T19:23:03+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "CU",
+   "GB"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+    "fact": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2333,
+  "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+  "description": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T15:39:20+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "IL",
+   "PS"
   ],
   "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242579",
-    "fact": "New US strikes on Cuba highly likely in coming days — analyst",
+    "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+    "fact": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
     "lang": "en",
-    "source": "TASS",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -1552,31 +1203,371 @@
   "article_count": 1
  },
  {
-  "event_id": 1243,
-  "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-  "description": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:10:40+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2495,
+  "title": "Our Best Profiles of 2026",
+  "description": "Our Best Profiles of 2026（來源：Foreign Policy，原文語言：en）",
+  "started_at": "2026-12-25T21:00:03+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "NA",
   "countries": [
-   "CN",
-   "IN",
-   "RU"
+   "US"
   ],
-  "category": "energy",
-  "importance": 5,
+  "category": "society",
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/economy/2242173",
-    "fact": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+    "url": "https://foreignpolicy.com/2026/12/25/profiles-best-metreweli-ghalibaf-mcgurk-aoc-sarah-rogers/",
+    "fact": "Our Best Profiles of 2026",
     "lang": "en",
-    "source": "TASS",
+    "source": "Foreign Policy",
     "status": "reported"
    }
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 8
+  "article_count": 1
+ },
+ {
+  "event_id": 2334,
+  "title": "Children in Yemen’s Sanaa live in fear of going to school",
+  "description": "Children in Yemen’s Sanaa live in fear of going to school（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T15:42:50+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "YE"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+    "fact": "Children in Yemen’s Sanaa live in fear of going to school",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2335,
+  "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+  "description": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T15:52:57+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "MY"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+    "fact": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2336,
+  "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+  "description": "Salva Kiir seeks to extend 15-year rule in South Sudan election（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T17:05:38+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "SD",
+   "SS"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+    "fact": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2337,
+  "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+  "description": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T17:08:44+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "QA"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+    "fact": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2338,
+  "title": "Seven killed as ethnic violence flares in India’s Manipur",
+  "description": "Seven killed as ethnic violence flares in India’s Manipur（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T17:17:09+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "IN"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+    "fact": "Seven killed as ethnic violence flares in India’s Manipur",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2339,
+  "title": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+  "description": "Black Sun, Crusader cross: How far-right symbols spread across borders（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T17:38:12+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "QA"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
+    "fact": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2341,
+  "title": "Africa’s cocoa farmers should not foot Europe’s green bill",
+  "description": "Africa’s cocoa farmers should not foot Europe’s green bill（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T18:03:12+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "QA"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
+    "fact": "Africa’s cocoa farmers should not foot Europe’s green bill",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2342,
+  "title": "Cubans describe shrapnel falling on homes during US attack",
+  "description": "Cubans describe shrapnel falling on homes during US attack（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T18:18:34+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "QA"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
+    "fact": "Cubans describe shrapnel falling on homes during US attack",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2343,
+  "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+  "description": "Fight, submit or rise up? What are Cuba’s options after US attack?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T18:41:31+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+    "fact": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2496,
+  "title": "Latin America’s Turbulent 2026",
+  "description": "Latin America’s Turbulent 2026（來源：Foreign Policy，原文語言：en）",
+  "started_at": "2026-12-25T21:00:00+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "energy",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://foreignpolicy.com/2026/12/25/latin-america-trump-venezuela-maduro-un-secretary-general-el-nino/",
+    "fact": "Latin America’s Turbulent 2026",
+    "lang": "en",
+    "source": "Foreign Policy",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2340,
+  "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+  "description": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T17:43:25+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "CU",
+   "IR"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+    "fact": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 2
+ },
+ {
+  "event_id": 2344,
+  "title": "Lebanon’s second airport brings optimism over potential economic boost",
+  "description": "Lebanon’s second airport brings optimism over potential economic boost（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T21:00:27+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "LB"
+  ],
+  "category": "economics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
+    "fact": "Lebanon’s second airport brings optimism over potential economic boost",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2345,
+  "title": "What ties does Cuba have to Russia and China, and could they act?",
+  "description": "What ties does Cuba have to Russia and China, and could they act?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T20:46:45+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "ME",
+  "countries": [
+   "CN",
+   "CU",
+   "RU"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+    "fact": "What ties does Cuba have to Russia and China, and could they act?",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
  }
 ]
