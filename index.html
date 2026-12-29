@@ -1,77 +1,141 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PANOPTES · Global Intelligence</title>
 <meta name="description" content="PANOPTES — Global Intelligence, Research & Strategic Analysis System。數據來自 PANOPTES Core 自動發布的真實快照；研究紀錄，不構成投資或政策建議。">
+<meta name="theme-color" content="#0a0a0c">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
 <style>
-:root{--bg:#f6f1e4;--panel:#fffdf6;--panel2:#f0e9d8;--border:#d8cfb8;--text:#23272e;
---muted:#7a7667;--navy:#16233a;--gold:#a9802f;--green:#4a6b3f;--red:#9c3a2e}
+:root{
+--bg:#0a0a0c;--bg-2:#101014;--bg-3:#16161d;--bg-elevated:#14141a;
+--text:#ece9e4;--text-strong:#fff;--muted:#a09caa;--faint:#6f6b79;
+--line:#ece9e41c;--line-strong:#ece9e438;
+--accent:#9a6bff;--accent-2:#c3a8ff;--accent-soft:#9a6bff1f;--emphasis:#e9c46a;
+--green:#7fbf93;--red:#e28888;--warn:#e9c46a;
+--font-latin:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+--font-cjk:"Songti TC","Songti SC","Source Han Serif TC","Noto Serif TC","Noto Serif CJK TC",STSong,serif;
+--radius:2px;
+--navy:#9a6bff;--gold:#e9c46a;--panel:#14141a;--panel2:#16161d;--border:#ece9e41c;
+}
+[data-theme="light"]{
+--bg:#f5efe2;--bg-2:#efe7d6;--bg-3:#e8ddc8;--bg-elevated:#fbf7ee;
+--text:#191611;--text-strong:#000;--muted:#5d5649;--faint:#8a8171;
+--line:#1916111c;--line-strong:#19161138;
+--accent:#a87a13;--accent-2:#8a6208;--accent-soft:#a87a131f;--emphasis:#1d4ed8;
+--green:#3f7a4e;--red:#a8342a;--warn:#a87a13;
+--navy:#a87a13;--gold:#1d4ed8;--panel:#fbf7ee;--panel2:#efe7d6;--border:#1916111c;
+}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--text);font:15px/1.75 Georgia,'Palatino Linotype','Noto Serif TC',serif;min-height:100vh}
-a{color:var(--navy);text-decoration:none;border-bottom:1px dotted var(--gold)}a:hover{color:var(--gold)}
-header{background:var(--navy);color:var(--bg);padding:34px 24px 26px}
-header .wrap{max-width:1180px;margin:0 auto}
-h1{font-size:30px;letter-spacing:.08em;color:#fff;font-weight:600}
-h1 .mark{color:var(--gold)}
-.sub{color:#c9c2ae;font-size:13px;margin-top:6px;letter-spacing:.03em}
-.toolbar{display:flex;justify-content:flex-end;gap:10px;padding:10px 24px;max-width:1180px;margin:0 auto}
-.toolbar button{background:none;border:1px solid var(--border);color:var(--muted);padding:3px 12px;border-radius:6px;cursor:pointer;font:inherit;font-size:12px}
-.toolbar button.on{color:var(--gold);border-color:var(--gold)}
-nav.sections{display:flex;flex-wrap:wrap;gap:5px;padding:12px 24px;max-width:1180px;margin:0 auto;border-bottom:2px solid var(--navy)}
-nav.sections a{color:var(--navy);font-size:13px;padding:3px 9px;border:1px solid transparent;border-radius:6px}
-nav.sections a:hover{border-color:var(--gold);color:var(--gold)}
-main{max-width:1180px;margin:0 auto;padding:12px 24px 70px}
-section{margin-bottom:44px;scroll-margin-top:12px}
-h2{font-size:19px;color:var(--navy);letter-spacing:.05em;margin-bottom:6px;font-weight:600;border-bottom:2px solid var(--gold);display:inline-block;padding-bottom:2px}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:15px/1.75 var(--font-latin),var(--font-cjk),serif;min-height:100vh}
+a{color:var(--accent);text-decoration:none;border-bottom:1px dotted var(--accent)}a:hover{color:var(--accent-2)}
+header{border-bottom:1px solid var(--line)}
+header .wrap{max-width:1180px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;border:none;color:var(--text)}
+.brand-icon{width:40px;height:40px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.25}
+.brand-name{font-size:16.5px;color:var(--text-strong);letter-spacing:.14em;font-weight:600}
+.brand-sub{font-size:10.5px;color:var(--faint);letter-spacing:.08em}
+.head-actions{margin-left:auto;display:flex;gap:8px;align-items:center}
+.head-actions button{background:none;border:1px solid var(--line-strong);color:var(--muted);padding:3px 11px;border-radius:var(--radius);cursor:pointer;font:inherit;font-size:12px;letter-spacing:.05em}
+.head-actions button:hover{color:var(--accent);border-color:var(--accent)}
+.head-actions button.on{color:var(--accent);border-color:var(--accent)}
+.hero{max-width:1180px;margin:0 auto;padding:60px 24px 38px;border-bottom:1px solid var(--line)}
+.kicker{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;font-family:var(--font-latin)}
+.kicker::before{content:"— ";color:var(--emphasis)}
+.hero-title{font-size:54px;line-height:1.12;color:var(--text-strong);letter-spacing:.02em;font-weight:600;margin-bottom:16px}
+.hero-title .dot{color:var(--emphasis)}
+.hero-intro{color:var(--muted);max-width:46rem;font-size:15px;margin-bottom:18px}
+.hero-meta{font-size:12px;color:var(--faint);letter-spacing:.08em}
+nav.sections{display:flex;flex-wrap:wrap;gap:4px;padding:14px 24px;max-width:1180px;margin:0 auto;border-bottom:1px solid var(--line)}
+nav.sections a{color:var(--muted);font-size:12.5px;padding:3px 10px;border:1px solid transparent;border-radius:var(--radius);letter-spacing:.04em}
+nav.sections a:hover{color:var(--accent);border-color:var(--line-strong)}
+main{max-width:1180px;margin:0 auto;padding:10px 24px 70px}
+section{margin-bottom:52px;scroll-margin-top:18px}
+h2{font-size:20px;color:var(--text-strong);letter-spacing:.07em;margin-bottom:8px;font-weight:600;display:inline-block;border-bottom:2px solid var(--accent);padding-bottom:4px}
 .sec-note{color:var(--muted);font-size:13px;margin-bottom:12px}
-.panel{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:16px;overflow-x:auto}
+.panel{background:var(--bg-elevated);border:1px solid var(--line);border-radius:var(--radius);padding:16px;overflow-x:auto}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
-th{color:var(--muted);text-align:left;font-weight:600;border-bottom:2px solid var(--border);padding:7px 9px;white-space:nowrap;font-size:12px}
-td{border-bottom:1px solid var(--panel2);padding:7px 9px;vertical-align:top}
-tr:hover td{background:var(--panel2)}
+th{color:var(--muted);text-align:left;font-weight:600;border-bottom:1px solid var(--line-strong);padding:7px 9px;white-space:nowrap;font-size:12px;letter-spacing:.05em}
+td{border-bottom:1px solid var(--line);padding:7px 9px;vertical-align:top}
+tr:hover td{background:var(--bg-2)}
 .kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
-.kv .cell{background:var(--panel2);border:1px solid var(--border);border-radius:8px;padding:10px}
-.kv .k{color:var(--muted);font-size:12px}.kv .v{font-size:19px;margin-top:2px;color:var(--navy)}
-.empty{color:var(--muted);font-style:italic;padding:18px 4px}
-.badge{display:inline-block;padding:0 9px;border-radius:10px;border:1px solid var(--border);font-size:12px;color:var(--muted)}
+.kv .cell{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:10px}
+.kv .k{color:var(--muted);font-size:12px}.kv .v{font-size:19px;margin-top:2px;color:var(--accent)}
+.empty{color:var(--faint);font-style:italic;padding:18px 4px}
+.badge{display:inline-block;padding:0 9px;border-radius:var(--radius);border:1px solid var(--line-strong);font-size:12px;color:var(--muted)}
 .badge.ok,.badge.verified,.badge.up,.badge.correct,.badge.acknowledged{border-color:var(--green);color:var(--green)}
 .badge.error,.badge.unverified,.badge.down,.badge.incorrect,.badge.critical{border-color:var(--red);color:var(--red)}
-.badge.warn,.badge.developing,.badge.pending,.badge.major{border-color:var(--gold);color:var(--gold)}
+.badge.warn,.badge.developing,.badge.pending,.badge.major{border-color:var(--warn);color:var(--warn)}
 .pos{color:var(--green)}.neg{color:var(--red)}
-.verif{font-size:11px;color:var(--muted)}
-.mt{color:var(--gold);font-size:11px}
-.report{background:var(--panel2);border:1px solid var(--border);border-radius:8px;padding:14px;margin-bottom:10px}
-.report .who{color:var(--navy);font-size:14px;margin-bottom:6px;font-weight:600}
+.verif{font-size:11px;color:var(--faint)}
+.mt{color:var(--emphasis);font-size:11px}
+.report{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin-bottom:10px}
+.report .who{color:var(--accent);font-size:14px;margin-bottom:6px;font-weight:600}
 .report .narr{font-size:14px;white-space:pre-wrap}
-.report .facts{color:var(--muted);font-size:12px;margin-top:8px;white-space:pre-wrap;max-height:160px;overflow:auto;border-top:1px dashed var(--border);padding-top:6px}
+.report .facts{color:var(--muted);font-size:12px;margin-top:8px;white-space:pre-wrap;max-height:160px;overflow:auto;border-top:1px dashed var(--line-strong);padding-top:6px}
 .json{color:var(--muted);font-size:12px;white-space:pre-wrap;word-break:break-all;max-width:420px}
-.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:10px}
-.card .t{color:var(--navy);font-weight:600;font-size:15px;margin-bottom:4px}
+.card{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin-bottom:10px}
+.card .t{color:var(--accent);font-weight:600;font-size:15px;margin-bottom:4px}
 .card .m{color:var(--muted);font-size:12.5px;white-space:pre-wrap;max-height:120px;overflow:auto}
 .card .meta{color:var(--muted);font-size:12px;margin-top:6px}
-footer{border-top:2px solid var(--navy);padding:20px 24px;max-width:1180px;margin:0 auto;color:var(--muted);font-size:12px}
+footer{border-top:1px solid var(--line-strong);padding:22px 24px;max-width:1180px;margin:0 auto;color:var(--faint);font-size:12px;letter-spacing:.03em}
+footer a{color:var(--faint);border-bottom:1px dotted var(--line-strong)}
+footer a:hover{color:var(--accent)}
 svg.spark{width:100%;height:110px}
-svg.spark polyline{fill:none;stroke:var(--navy);stroke-width:2}
-svg.map{width:100%;height:auto;background:var(--panel2);border:1px solid var(--border);border-radius:8px}
-svg.map circle{fill:var(--gold);stroke:var(--navy);stroke-width:.6;opacity:.85}
-svg.map text{font-size:10px;fill:var(--muted)}
-svg.map line.g{stroke:#c9c2ae;stroke-width:.4}
-svg.map .box{stroke:#a89f86;stroke-width:.5;fill:none}
-details{margin-bottom:8px;border:1px solid var(--border);border-radius:8px;padding:10px 14px;background:var(--panel)}
-summary{cursor:pointer;color:var(--navy);font-weight:600;font-size:14px}
+svg.spark polyline{fill:none;stroke:var(--accent);stroke-width:2}
+svg.map{width:100%;height:auto;background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius)}
+svg.map circle{fill:var(--emphasis);stroke:var(--accent);stroke-width:.6;opacity:.85}
+svg.map text{font-size:10px;fill:var(--faint)}
+svg.map line.g{stroke:var(--line);stroke-width:.4}
+svg.map .box{stroke:var(--line-strong);stroke-width:.5;fill:none}
+details{margin-bottom:8px;border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;background:var(--bg-elevated)}
+summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px}
 details .body{font-size:14px;white-space:pre-wrap;margin-top:8px;color:var(--text)}
 .facts-inline{font-size:12.5px;color:var(--muted);white-space:pre-wrap}
+.rp-block{border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-bottom:14px;background:var(--bg-elevated)}
+.rp-head{font-size:15px;color:var(--text-strong);font-weight:600;letter-spacing:.06em;margin-bottom:12px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.rp-no{display:inline-block;color:var(--emphasis);border:1px solid var(--line-strong);border-radius:var(--radius);padding:0 7px;margin-right:8px;font-size:12px;font-weight:600}
+.rp-body{font-size:14.5px;white-space:pre-wrap}
+.rp-event{border-left:2px solid var(--accent);padding:4px 0 4px 14px;margin:14px 0}
+.rp-ev-head{font-size:15px;color:var(--text-strong);font-weight:600}
+.rp-ev-desc{color:var(--muted);font-size:13.5px;margin-top:4px;white-space:pre-wrap}
+.rp-ev-ana{font-size:13.5px;margin-top:8px;background:var(--accent-soft);border-radius:var(--radius);padding:8px 10px;white-space:pre-wrap}
+.rp-ev-ana b,.rp-ev-imp b{color:var(--accent)}
+.rp-ev-imp{font-size:13.5px;margin-top:6px;white-space:pre-wrap}
+.rp-ev-fact{font-size:12.5px;margin-top:6px;color:var(--green);white-space:pre-wrap}
+.rp-ev-disp{font-size:12.5px;margin-top:6px;color:var(--red);white-space:pre-wrap}
+.rp-ev-meta{font-size:11.5px;color:var(--faint);margin-top:8px;letter-spacing:.04em}
+.rp-alert{border-left:2px solid var(--red);padding:8px 12px;margin:10px 0;background:var(--bg-2);border-radius:var(--radius);font-size:13.5px}
+.rp-alert.major{border-left-color:var(--warn)}
+.rp-fc{font-size:13.5px;padding:7px 0;border-bottom:1px dashed var(--line);white-space:pre-wrap}
+.rp-fc:last-child{border-bottom:none}
+.rp-disclaim{margin-top:14px;font-size:12px;color:var(--faint)}
 </style>
 </head>
 <body>
-<header><div class="wrap"><h1><span class="mark">PANOPTES</span> · 全球情報</h1>
-<div class="sub">Global Intelligence, Research &amp; Strategic Analysis System · 全球情報、研究與戰略分析系統 · 非投資建議 / Not investment advice</div></div></header>
-<div class="toolbar"><button id="zh" onclick="setLang('zh')">繁體中文</button><button id="en" onclick="setLang('en')">English</button></div>
-<nav class="sections" id="nav"></nav>
+<header><div class="wrap">
+<a class="brand" href="#top">
+<img class="brand-icon" src="./icon.svg" width="40" height="40" alt="PANOPTES">
+<span class="brand-text"><span class="brand-name">PANOPTES</span><span class="brand-sub">panoptes.wenxuanxu.uk</span></span>
+</a>
+<div class="head-actions">
+<button id="zh" onclick="setLang('zh')">繁體中文</button><button id="en" onclick="setLang('en')">English</button>
+<button id="theme-toggle" title="切換明暗主題" aria-label="切換明暗主題">☀</button>
+</div>
+</div></header>
 <main>
-<section id="s-overview"><h2>總覽</h2><div class="sec-note" id="intro"></div><div class="panel"><div class="empty">…</div></div></section>
+<section class="hero" id="top">
+<div class="kicker">GLOBAL INTELLIGENCE — RESEARCH — STRATEGIC ANALYSIS</div>
+<h1 class="hero-title">PANOPTES<span class="dot">.</span></h1>
+<p class="hero-intro" id="intro"></p>
+<div class="hero-meta" id="pub"></div>
+</section>
+<nav class="sections" id="nav"></nav>
+<section id="s-report"><h2>報表</h2><div class="panel"><div class="empty">…</div></div></section>
+<section id="s-overview"><h2>總覽</h2><div class="panel"><div class="empty">…</div></div></section>
 <section id="s-news"><h2>全球新聞</h2><div class="panel"><div class="empty">…</div></div></section>
 <section id="s-map"><h2>全球地圖</h2><div class="panel"><div class="empty">…</div></div></section>
 <section id="s-regions"><h2>區域</h2><div class="panel"><div class="empty">…</div></div></section>
@@ -87,7 +151,7 @@ details .body{font-size:14px;white-space:pre-wrap;margin-top:8px;color:var(--tex
 <section id="s-archive"><h2>檔案庫</h2><div class="panel"><div class="empty">…</div></div></section>
 <section id="s-admin"><h2>系統管理</h2><div class="panel"><div class="empty">…</div></div></section>
 </main>
-<footer><span id="pub"></span> · Powered by PANOPTES Core · forecasts &amp; integration events are append-only (immutable by database trigger)</footer>
+<footer>Powered by PANOPTES Core · <a href="https://panoptes.wenxuanxu.uk/">panoptes.wenxuanxu.uk</a> · forecasts &amp; integration events are append-only (immutable by database trigger)</footer>
 <script>
 const REPO="WenxuanXu-source/panoptes-data";
 let LANG=localStorage.getItem("panoptes_lang")||"zh";
@@ -97,6 +161,15 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","
 function num(v,d){return v==null?"—":Number(v).toLocaleString("en-US",{maximumFractionDigits:d==null?4:d})}
 function dt(v){return v?String(v).replace("T"," ").slice(0,16):"—"}
 function d8(v){return v?String(v).slice(0,10):"—"}
+function applyTheme(t){
+  document.documentElement.setAttribute("data-theme",t);
+  const m=document.querySelector('meta[name="theme-color"]');
+  if(m)m.setAttribute("content",t==="dark"?"#0a0a0c":"#f5efe2");
+  const b=$("#theme-toggle");
+  if(b){b.textContent=t==="dark"?"☀":"☾";b.title=t==="dark"?"切換為淺色主題 / Switch to light":"切換為深色主題 / Switch to dark";}
+}
+let THEME=localStorage.getItem("panoptes_theme")||"dark";
+applyTheme(THEME);
 async function fetchData(file){
   const urls=[`./data/${file}`,
               `https://raw.githubusercontent.com/${REPO}/main/data/${file}`,
@@ -122,6 +195,42 @@ function renderTable(rows,cols,limit){
     }).join("")+"</tr>";
   }
   return h+"</table>";
+}
+async function renderReport(){
+  const [ev,st,al,fc,sg]=await Promise.all([
+    fetchData("events/active.json"),
+    fetchData("intelligence/strategic.json"),
+    fetchData("intelligence/alerts.json"),
+    fetchData("intelligence/forecasts.json"),
+    fetchData("integration/status.json")]);
+  const el=$("#s-report .panel");let h="";
+  const IMPL=[["economic_implications",I("經濟影響","Economic impact")],["political_implications",I("政治影響","Political impact")],["security_implications",I("安全影響","Security impact")]];
+  const exec=st&&st.daily_executive;
+  if(exec)h+=`<div class="rp-block"><div class="rp-head"><span class="rp-no">Ⅰ</span>${I("執行摘要","Executive Summary")}</div><div class="rp-body">${esc(exec)}</div></div>`;
+  const evs=Array.isArray(ev)?ev.slice(0,6):[];
+  if(evs.length){
+    h+=`<div class="rp-block"><div class="rp-head"><span class="rp-no">Ⅱ</span>${I("要聞與研判","Key Events & Analysis")}</div>`+
+    evs.map(e=>`<article class="rp-event">
+<div class="rp-ev-head">${esc(e.title)} ${badge(e.status)} <span class="verif">${I("重要性","Importance")} ${num(e.importance)} · ${I("置信度","Confidence")} ${esc(e.confidence||"—")} · ${num(e.article_count,0)} ${I("篇報導","articles")} · ${esc(e.region||"—")}</span></div>
+${e.description?`<div class="rp-ev-desc">${esc(e.description)}</div>`:""}
+${e.agent_analysis?`<div class="rp-ev-ana"><b>${I("情報官研判","Agent analysis")}</b>：${esc(e.agent_analysis)}</div>`:""}
+${IMPL.map(([k,l])=>e[k]?`<div class="rp-ev-imp"><b>${l}</b>：${esc(e[k])}</div>`:"").join("")}
+${e.verified_facts&&e.verified_facts.length?`<div class="rp-ev-fact">✓ ${I("已核實事實","Verified facts")}：${esc(e.verified_facts.join("；"))}</div>`:""}
+${e.disputed_claims&&e.disputed_claims.length?`<div class="rp-ev-disp">⚡ ${I("爭議說法","Disputed claims")}：${esc(e.disputed_claims.join("；"))}</div>`:""}
+<div class="rp-ev-meta">${I("開始","Started")} ${dt(e.started_at)} · ${I("更新","Updated")} ${dt(e.updated_at)}</div>
+</article>`).join("")+`</div>`;
+  }
+  const als=Array.isArray(al)?al.slice(0,5):[];
+  if(als.length)h+=`<div class="rp-block"><div class="rp-head"><span class="rp-no">Ⅲ</span>${I("重大告警","Major Alerts")}</div>`+als.map(a=>`<div class="rp-alert ${esc(a.severity||"")}"><b>${esc(a.title)}</b> <span class="verif">${esc(a.severity||"—")} · ${dt(a.created_at)} · ${I("已確認","confirmed")} ${a.confirmed?"✓":"✗"}</span>${a.body?`<div class="rp-ev-desc" style="margin-top:4px">${esc(a.body)}</div>`:""}</div>`).join("")+`</div>`;
+  const stratx=st&&st.daily_strategic;
+  if(stratx)h+=`<div class="rp-block"><div class="rp-head"><span class="rp-no">Ⅳ</span>${I("戰略研判","Strategic Assessment")}</div><div class="rp-body">${esc(stratx)}</div></div>`;
+  const fcs=fc&&fc.active||[];
+  if(fcs.length)h+=`<div class="rp-block"><div class="rp-head"><span class="rp-no">Ⅴ</span>${I("前瞻預測","Active Forecasts")}</div>`+fcs.slice(0,6).map(f=>`<div class="rp-fc">${esc(f.statement)} <span class="verif">P ${num(f.probability)} · ${esc(f.horizon||"—")} · ${esc(f.agent||"—")}</span></div>`).join("")+`</div>`;
+  const sigs=sg&&sg.market_signals||[];
+  if(sigs.length)h+=`<div class="rp-block"><div class="rp-head"><span class="rp-no">Ⅵ</span>${I("市場脈動（ARGUS → PANOPTES）","Market Pulse (ARGUS → PANOPTES)")}</div>`+sigs.map(m=>`<div class="rp-fc">${dt(m.ts)} · ${esc(m.kind||"signal")} · ${esc(m.source||"")}<div class="facts-inline">${esc(JSON.stringify(m.payload||{}))}</div></div>`).join("")+`</div>`;
+  if(!h){el.innerHTML=emptyState();return}
+  h+=`<div class="rp-disclaim">${I("本報表由 PANOPTES Core 自動生成：數字與已核實事實來自資料庫與多來源核實；研判敘述由 qwen2.5:3b 生成（不可用時降級為純事實）。研究紀錄，不構成投資或政策建議。","Auto-generated by PANOPTES Core: figures and verified facts come from the database and multi-source verification; narratives are generated by qwen2.5:3b (fact-only fallback when unavailable). Research record — not investment or policy advice.")}</div>`;
+  el.innerHTML=h;
 }
 async function secOverview(){
   const st=await fetchData("status.json");
@@ -333,6 +442,7 @@ async function secAdmin(){
   <div class="sec-note" style="margin-top:10px">${I("管理端不經公開網站暴露；憑證存於數據盤 configuration 目錄。","Admin endpoints are not exposed via the public site; credentials live in the data volume's configuration directory.")}</div>`;
 }
 const SECTIONS=[
+  ["s-report",I("報表","Report"),renderReport],
   ["s-overview",I("總覽","Overview"),secOverview],
   ["s-news",I("全球新聞","Global News"),secNews],
   ["s-map",I("全球地圖","Global Map"),secMap],
@@ -356,6 +466,8 @@ function build(){
     "PANOPTES is a long-running autonomous global intelligence, research and strategic analysis system: continuous multilingual collection, cross-source verification, event tracking, multi-agent research and strategic forecasting. Every claim carries provenance with strict separation of verified facts / unverified / disputed / interpretation / hypothesis / forecast; \"insufficient information\" is a valid conclusion. Not investment or policy advice.");
   $("#nav").innerHTML=SECTIONS.map(s=>`<a href="#${s[0]}">${esc(s[1])}</a>`).join("");
   $("#zh").className=LANG==="zh"?"on":"";$("#en").className=LANG==="en"?"on":"";
+  const tt=$("#theme-toggle");
+  if(tt)tt.onclick=()=>{THEME=THEME==="dark"?"light":"dark";localStorage.setItem("panoptes_theme",THEME);applyTheme(THEME)};
   SECTIONS.forEach(s=>s[2]());
   $("#pub").textContent="";
   fetchData("status.json").then(st=>{if(st)$("#pub").textContent=(LANG==="zh"?"資料發布於 ":"Data published ")+dt(st.generated_at)+" UTC"});
