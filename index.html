@@ -115,6 +115,16 @@ details .body{font-size:14px;white-space:pre-wrap;margin-top:8px;color:var(--tex
 .rp-persp-c{margin-top:8px}
 .rp-persp-cc{font-size:12px;color:var(--emphasis);letter-spacing:.06em}
 .rp-persp-i{font-size:12.5px;color:var(--muted);padding-left:10px}
+.badge.confirmed{border-color:var(--green);color:var(--green)}
+.badge.stale{border-color:var(--line-strong);color:var(--faint)}
+.rp-tl{margin-top:10px;border-left:2px solid var(--line-strong);padding-left:12px}
+.rp-tl-h{font-size:12px;color:var(--muted);letter-spacing:.04em;margin-bottom:4px}
+.rp-tl-i{display:grid;grid-template-columns:78px 150px 1fr;gap:8px;font-size:12.5px;padding:2px 0;align-items:baseline}
+.rp-tl-t{color:var(--faint);font-size:11.5px;white-space:nowrap}
+.rp-tl-s{color:var(--emphasis);font-size:12px}
+.rp-tl-title a{color:var(--text);border-bottom:1px dotted var(--line-strong)}
+.rp-tl-title a:hover{color:var(--accent)}
+@media (max-width:720px){.rp-tl-i{grid-template-columns:1fr}}
 .rp-alert{border-left:2px solid var(--red);padding:8px 12px;margin:10px 0;background:var(--bg-2);border-radius:var(--radius);font-size:13.5px}
 .rp-alert.major{border-left-color:var(--warn)}
 .rp-fc{font-size:13.5px;padding:7px 0;border-bottom:1px dashed var(--line);white-space:pre-wrap}
@@ -209,6 +219,10 @@ function countryBadges(sc){if(!sc||!Object.keys(sc).length)return "";return Obje
 function perspectivesHtml(p){if(!p||!p.by_country)return "";const cs=Object.entries(p.by_country);if(!cs.length)return "";
   return `<details class="rp-persp"><summary>${I("各方觀點：按來源國查看原始標題（","Viewpoints: source headlines by country (")}${cs.length} ${I("國","countries")}）</summary>`+
   cs.sort((a,b)=>(b[1].length)-(a[1].length)).map(([c,items])=>`<div class="rp-persp-c"><div class="rp-persp-cc">${esc(cName(c))}</div>${items.map(it=>`<div class="rp-persp-i">${esc(it.source)}${it.verification==="verified"?' <span class="verif">✓</span>':""}：${esc(it.title)}</div>`).join("")}</div>`).join("")+`</details>`}
+function timelineHtml(p,total){if(!p||!p.timeline||!p.timeline.length)return "";
+  const shown=p.timeline.length;
+  return `<div class="rp-tl"><div class="rp-tl-h">${I("跟進報導","Follow-up reporting")} <span class="verif">${num(total||shown,0)} ${I("篇，按時間順序","articles, chronological")}${total&&total>shown?I("（僅列最近 "+shown+" 篇）","(latest "+shown+" shown)"):""}</span></div>`+
+  p.timeline.map(it=>`<div class="rp-tl-i"><span class="rp-tl-t">${dt(it.t)}</span><span class="rp-tl-s">${esc(cName(it.country))} · ${esc(it.source)}</span>${it.verification==="verified"?'<span class="verif">✓</span>':""}<span class="rp-tl-title">${it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>`:esc(it.title)}</span></div>`).join("")+`</div>`}
 async function renderReport(){
   const [ev,st,al,fc,sg,persp]=await Promise.all([
     fetchData("events/active.json"),
@@ -222,24 +236,28 @@ async function renderReport(){
   const IMPL=[["economic_implications",I("經濟影響","Economic impact")],["political_implications",I("政治影響","Political impact")],["security_implications",I("安全影響","Security impact")]];
   const exec=st&&st.daily_executive;
   if(exec)h+=`<div class="rp-block"><div class="rp-head"><span class="rp-no">Ⅰ</span>${I("執行摘要","Executive Summary")}</div><div class="rp-body">${esc(exec)}</div></div>`;
-  const evs=Array.isArray(ev)?ev.slice(0,6):[];
+  const allEv=Array.isArray(ev)?ev:[];const evs=allEv.slice(0,8);const rest=allEv.slice(8);
   if(evs.length){
-    h+=`<div class="rp-block"><div class="rp-head"><span class="rp-no">Ⅱ</span>${I("要聞與研判","Key Events & Analysis")}</div>`+
+    h+=`<div class="rp-block rp-dossiers"><div class="rp-head"><span class="rp-no">Ⅱ</span>${I("事件卷宗（持續跟進）","Event Dossiers (ongoing)")} <span class="verif">${I("每個事件：跟進時間線 → 各家說法 → 綜合研判","per event: timeline → viewpoints → synthesis")}</span></div>`+
     evs.map(e=>{
       const aa=e.agent_analysis;const ana=typeof aa==="string"?aa:(aa&&typeof aa==="object"&&typeof aa.analysis==="string"?aa.analysis:null);
       const aaObj=aa&&typeof aa==="object"?aa:{};
       const sc=e.source_countries||aaObj.source_countries||{};
+      const p=PMAP[e.event_id];const last=p&&p.timeline&&p.timeline.length?p.timeline[p.timeline.length-1].t:null;
+      const nCountries=Object.keys(sc).length;
       return `<article class="rp-event">
-<div class="rp-ev-head">${esc(e.title)} ${badge(e.status)} <span class="verif">${I("重要性","Importance")} ${num(e.importance)} · ${I("置信度","Confidence")} ${esc(e.confidence||"—")} · ${num(e.article_count,0)} ${I("篇報導","articles")} · ${esc(e.region||"—")}</span></div>
+<div class="rp-ev-head">${esc(e.title)} ${badge(e.status)} <span class="verif">${I("重要性","Importance")} ${num(e.importance)} · ${I("置信度","Confidence")} ${esc(e.confidence||"—")} · ${num(e.article_count,0)} ${I("篇","articles")} · ${nCountries} ${I("國來源","source countries")}${last?" · "+I("最後報導","latest")+" "+dt(last):""} · ${esc(e.region||"—")}</span></div>
 ${e.description?`<div class="rp-ev-desc">${esc(e.description)}</div>`:""}
 ${Object.keys(sc).length?`<div class="rp-ev-src"><span class="verif">${I("來源分佈","Sources by country")}</span> ${countryBadges(sc)}</div>`:""}
-${ana?`<div class="rp-ev-ana"><b>${I("綜合研判","Synthesis")}</b>${aaObj.llm_used===false?` <span class="badge warn">${I("僅事實","facts only")}</span>`:""}<span class="verif"> ${esc(aaObj.model||"")} · ${dt(aaObj.analyzed_at)}</span><br>${esc(ana)}</div>`:""}
+${timelineHtml(p,e.article_count)}
+${perspectivesHtml(p)}
+${ana?`<div class="rp-ev-ana"><b>${I("綜合研判","Synthesis")}</b>${aaObj.llm_used===false?` <span class="badge warn">${I("僅事實","facts only")}</span>`:""}${aaObj.new_articles_since_prev!=null&&aaObj.new_articles_since_prev>0?` <span class="verif">${I("自上次研判新增","new since previous")} ${num(aaObj.new_articles_since_prev,0)} ${I("篇","articles")}</span>`:""}<span class="verif"> ${esc(aaObj.model||"")} · ${dt(aaObj.analyzed_at)}</span><br>${esc(ana)}</div>`:""}
 ${IMPL.map(([k,l])=>e[k]?`<div class="rp-ev-imp"><b>${l}</b>：${esc(e[k])}</div>`:"").join("")}
-${e.verified_facts&&e.verified_facts.length?`<div class="rp-ev-fact">✓ ${I("已核實事實","Verified facts")}：${esc(e.verified_facts.join("；"))}</div>`:""}
+${e.verified_facts&&e.verified_facts.length?`<div class="rp-ev-fact">✓ ${I("已核實事實","Verified facts")}（${e.verified_facts.length}）：${esc(e.verified_facts.map(f=>typeof f==="string"?f:f.fact).join("；"))}</div>`:""}
 ${e.disputed_claims&&e.disputed_claims.length?`<div class="rp-ev-disp">⚡ ${I("爭議說法","Disputed claims")}：${esc(e.disputed_claims.join("；"))}</div>`:""}
-${perspectivesHtml(PMAP[e.event_id])}
-<div class="rp-ev-meta">${I("開始","Started")} ${dt(e.started_at)} · ${I("更新","Updated")} ${dt(e.updated_at)}</div>
+<div class="rp-ev-meta">#${esc(e.event_id)} · ${I("開始","Started")} ${dt(e.started_at)} · ${I("更新","Updated")} ${dt(e.updated_at)}</div>
 </article>`}).join("")+`</div>`;
+    if(rest.length)h+=`<details class="rp-persp"><summary>${I("其他推進中事件（","Other ongoing events (")}${rest.length}）</summary>${rest.map(e=>`<div class="rp-persp-i"> ${badge(e.status)} ${esc(e.title)} <span class="verif">imp ${num(e.importance)} · ${num(e.article_count,0)} ${I("篇","articles")}</span></div>`).join("")}</details>`;
   }
   const als=Array.isArray(al)?al.slice(0,5):[];
   if(als.length)h+=`<div class="rp-block"><div class="rp-head"><span class="rp-no">Ⅲ</span>${I("重大告警","Major Alerts")}</div>`+als.map(a=>`<div class="rp-alert ${esc(a.severity||"")}"><b>${esc(a.title)}</b> <span class="verif">${esc(a.severity||"—")} · ${dt(a.created_at)} · ${I("已確認","confirmed")} ${a.confirmed?"✓":"✗"}</span>${a.body?`<div class="rp-ev-desc" style="margin-top:4px">${esc(a.body)}</div>`:""}</div>`).join("")+`</div>`;
