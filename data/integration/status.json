@@ -1312,6 +1312,166 @@
    "kind": "market_signal",
    "counterparty": "ARGUS",
    "status": "ok",
+   "created_at": "2026-12-31T12:23:53.178508+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T11:23:53.169432+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T10:23:53.221528+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T09:23:53.299117+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T08:23:53.236858+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T07:23:53.268933+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T06:23:53.242424+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T05:23:53.245068+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T04:23:53.298004+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T03:23:53.223170+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T02:23:53.247516+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T01:23:54.048372+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-31T00:23:53.273205+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-30T23:23:53.272807+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-30T22:23:53.256602+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-30T21:23:53.299724+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-30T20:23:53.220476+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-30T19:23:53.202784+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-30T18:23:53.274371+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-30T17:23:53.246750+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
    "created_at": "2026-12-30T16:23:53.237684+08:00",
    "error": null
   },
@@ -1466,171 +1626,11 @@
    "status": "ok",
    "created_at": "2026-12-30T03:31:40.118390+08:00",
    "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-30T03:23:53.246471+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-30T02:31:39.861745+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-30T02:23:53.235018+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-30T01:31:44.379885+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-30T01:23:54.132026+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-30T00:31:41.456625+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-30T00:23:53.236560+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T23:31:40.325505+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T23:23:53.253028+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T22:23:53.240467+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "argus_response",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T21:38:54.158042+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "ack",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T21:38:53.564716+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier_delivery",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T21:38:52.973857+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T21:36:30.598244+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T21:23:53.222459+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T02:18:47.259282+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T02:14:46.689742+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "market_signal",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:46:58.541279+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "argus_response",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:23:43.165896+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "ack",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:23:41.907465+08:00",
-   "error": null
   }
  ],
  "market_signals": [
   {
-   "ts": "2026-12-30T16:23:53.238965+08:00",
+   "ts": "2026-12-31T12:23:53.180358+08:00",
    "kind": "market_context",
    "source": "ARGUS",
    "payload": {
@@ -1670,7 +1670,7 @@
    }
   },
   {
-   "ts": "2026-12-30T15:23:53.256295+08:00",
+   "ts": "2026-12-31T11:23:53.171521+08:00",
    "kind": "market_context",
    "source": "ARGUS",
    "payload": {
@@ -1710,7 +1710,7 @@
    }
   },
   {
-   "ts": "2026-12-30T14:23:53.274973+08:00",
+   "ts": "2026-12-31T10:23:53.223414+08:00",
    "kind": "market_context",
    "source": "ARGUS",
    "payload": {
@@ -1750,7 +1750,7 @@
    }
   },
   {
-   "ts": "2026-12-30T13:23:53.274361+08:00",
+   "ts": "2026-12-31T09:23:53.300835+08:00",
    "kind": "market_context",
    "source": "ARGUS",
    "payload": {
@@ -1790,7 +1790,7 @@
    }
   },
   {
-   "ts": "2026-12-30T12:23:53.192655+08:00",
+   "ts": "2026-12-31T08:23:53.241055+08:00",
    "kind": "market_context",
    "source": "ARGUS",
    "payload": {
